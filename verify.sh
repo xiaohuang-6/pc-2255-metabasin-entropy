@@ -3,7 +3,7 @@ set -euo pipefail
 
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 export PYTHONDONTWRITEBYTECODE=1
-export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 BLIS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 FLINT_NUM_THREADS=1
 
 # 1. Refuse optimization flags with literal exit code 2
 rc_o=0
@@ -37,7 +37,7 @@ python3 "$REPO/scripts/analyze_bmlj.py"
 python3 "$REPO/scripts/cross_check_cpp.py"
 python3 "$REPO/scripts/audit_literature.py"
 
-# 4. Run 35 adversarial tamper tests
+# 4. Run 37 adversarial tamper tests
 python3 "$REPO/scripts/tamper_tests.py"
 
 # 5. Verify SHA-256 manifest, zero .pyc files, zero leak hits

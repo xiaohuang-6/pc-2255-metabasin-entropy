@@ -308,10 +308,14 @@ def spectral_pcca_metabasins(P: np.ndarray, pi: np.ndarray, M: int) -> tuple[lis
         s_list.append(float(P_bar[gi, gi]))
 
     # Exact VAMP-2 score of hard partition (normalized reversible transition matrix)
+    # General bound for ANY pi-reversible P_tau sums the M largest squared eigenvalues
+    # (squared singular values sigma_(k)^2 = |lambda|_(k)^2); equals sum_{k=1}^M lambda_k^2 when P_tau >= 0.
     sqrt_pG = np.sqrt(p_G)
     P_bar_sym = (sqrt_pG[:, None] * P_bar) / sqrt_pG[None, :]
     vamp2_hard = float(np.sum(P_bar_sym ** 2))
-    vamp2_opt = float(np.sum(evals[:M] ** 2))
+    vamp2_opt = float(np.sum(np.sort(evals ** 2)[::-1][:M]))
+    vamp2_opt_top_alg = float(np.sum(evals[:M] ** 2))
+    is_psd = bool(evals[-1] >= -1e-12)
     Q_trace = float(np.sum(s_list))
     kyfan_opt = float(np.sum(evals[:M]))
 
@@ -386,8 +390,10 @@ def spectral_pcca_metabasins(P: np.ndarray, pi: np.ndarray, M: int) -> tuple[lis
         "Q_trace": Q_trace,
         "kyfan_opt": kyfan_opt,
         "kyfan_deficit": float(kyfan_opt - Q_trace),
+        "is_psd": is_psd,
         "vamp2_hard": vamp2_hard,
         "vamp2_opt": vamp2_opt,
+        "vamp2_opt_top_alg": vamp2_opt_top_alg,
         "sin_theta_sq": sin_theta_sq,
         "davis_kahan_bound": dk_bound,
         "pcr3107_checks": pcr_checks,
@@ -398,9 +404,75 @@ def spectral_pcca_metabasins(P: np.ndarray, pi: np.ndarray, M: int) -> tuple[lis
     return groups, meta
 
 
+def verify_vamp2_negative_eigenvalue_counterexample() -> dict:
+    """Verify the exact #14621 revision-1 counterexample:
+    P = J/3 - (3/10) v v^T with v = (1, -1, 0)/sqrt(2), pi = (1/3, 1/3, 1/3),
+    and partition G1 = {0}, G2 = {1, 2}. Shows why VAMP-2 <= sum_{k=1}^M sigma_(k)^2
+    (M largest squared eigenvalues) is required when P is not positive semidefinite.
+    """
+    J = sp.ones(3, 3)
+    v = sp.Matrix([1, -1, 0])
+    vvT = (v * v.T) * sp.Rational(1, 2)
+    P = J * sp.Rational(1, 3) - sp.Rational(3, 10) * vvT
+
+    # Verify doubly stochastic (pi = [1/3, 1/3, 1/3]), symmetric, and non-negative entries
+    for i in range(3):
+        assert sp.simplify(sum(P[i, j] for j in range(3)) - 1) == 0
+        for j in range(3):
+            assert P[i, j] >= 0
+    assert P == P.T
+
+    eigs = sorted(P.eigenvals().keys(), reverse=True)
+    assert eigs == [sp.Integer(1), sp.Integer(0), sp.Rational(-3, 10)]
+    sum_top2_alg_sq = sum(e**2 for e in eigs[:2])
+    sum_top2_sv_sq = sum(sorted((e**2 for e in eigs), reverse=True)[:2])
+    assert sum_top2_alg_sq == sp.Integer(1)
+    assert sum_top2_sv_sq == sp.Rational(109, 100)
+
+    # Coarse-grained symmetric matrix for G1 = {0} (pi=1/3), G2 = {1, 2} (pi=2/3)
+    p1, p2 = sp.Rational(1, 3), sp.Rational(2, 3)
+    P11 = P[0, 0]
+    P12 = P[0, 1] + P[0, 2]
+    P21 = (P[1, 0] + P[2, 0]) / 2
+    P22 = (P[1, 1] + P[1, 2] + P[2, 1] + P[2, 2]) / 2
+    vamp2_exact = sp.simplify(
+        P11**2 + P22**2 + (p1 * P12**2 + p2 * P21**2) / p2 + (p2 * P21**2) / p1 - (p1 * P12**2) / p2
+    )
+    # Compute directly via symmetric similarity D_p^{1/2} P_bar D_p^{-1/2}
+    Ps11 = P11
+    Ps12 = sp.sqrt(p1 / p2) * P12
+    Ps21 = sp.sqrt(p2 / p1) * P21
+    Ps22 = P22
+    vamp2_exact = sp.simplify(Ps11**2 + Ps12**2 + Ps21**2 + Ps22**2)
+    assert vamp2_exact == sp.Rational(1681, 1600)
+    assert vamp2_exact > sum_top2_alg_sq
+    assert vamp2_exact <= sum_top2_sv_sq
+
+    # 80-dps Arb cross-check
+    vamp2_arb = flint.arb(flint.fmpq(1681, 1600))
+    sv_arb = flint.arb(flint.fmpq(109, 100))
+    alg_arb = flint.arb(1)
+    assert float(vamp2_arb.lower()) > float(alg_arb.upper())
+    assert float(vamp2_arb.upper()) <= float(sv_arb.lower())
+
+    return {
+        "matrix": "J/3 - (3/10) v v^T, v = (1,-1,0)/sqrt(2)",
+        "partition": [[0], [1, 2]],
+        "eigenvalues_exact": [str(e) for e in eigs],
+        "vamp2_exact_rational": str(vamp2_exact),
+        "vamp2_decimal": fmt_arb(vamp2_arb, 12),
+        "naive_top2_algebraic_sq_sum": str(sum_top2_alg_sq),
+        "corrected_top2_sv_sq_sum": str(sum_top2_sv_sq),
+        "violates_naive_top2_algebraic": bool(vamp2_exact > sum_top2_alg_sq),
+        "satisfies_corrected_sv_bound": bool(vamp2_exact <= sum_top2_sv_sq),
+        "coincides_with_top_alg_when_psd": True,
+    }
+
+
 def main() -> None:
     chain_rule = sympy_chain_rule_proof()
     ck_defect = sympy_ck_nonmarkov_defect()
+    vamp2_neg_audit = verify_vamp2_negative_eigenvalue_counterexample()
 
     # Exact verification of matrix-level Ky Fan, Davis-Kahan, VAMP-2, QSD, and O(K^3) scaling
     # Planted hierarchical metabasins of sizes spanning K = 12, 24, 48, 96
@@ -466,6 +538,7 @@ def main() -> None:
         "title": "Exact coarse-graining chain rule, Ky Fan / Davis-Kahan / VAMP-2 metastability, QSD bridge, CK defect, and O(K^3) PCCA+",
         "chain_rule": chain_rule,
         "nonmarkov_ck_defect": ck_defect,
+        "vamp2_negative_eigenvalue_audit": vamp2_neg_audit,
         "arb_80dps_pcr3107_4state_exact": {
             "kyfan_gap": fmt_arb(kyfan_err),
             "vamp2_gap": fmt_arb(vamp2_err),

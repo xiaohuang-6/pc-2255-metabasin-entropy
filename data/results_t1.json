@@ -57,6 +57,7 @@
           0.004900964469514832,
           0.003847252988197632
         ],
+        "is_psd": true,
         "kyfan_deficit": 1.0312846132620734e-08,
         "kyfan_opt": 2.9980654526142456,
         "pcr3107_checks": [
@@ -99,7 +100,8 @@
         ],
         "sin_theta_sq": 1.0634939595632886e-08,
         "vamp2_hard": 2.9961328690442475,
-        "vamp2_opt": 2.9961328896461197
+        "vamp2_opt": 2.9961328896461197,
+        "vamp2_opt_top_alg": 2.9961328896461197
       },
       "planted_sizes": [
         3,
@@ -131,6 +133,7 @@
           0.02166558977496596,
           0.016092076673214068
         ],
+        "is_psd": true,
         "kyfan_deficit": 7.560278625362571e-09,
         "kyfan_opt": 3.9981907805927746,
         "pcr3107_checks": [
@@ -185,7 +188,8 @@
         ],
         "sin_theta_sq": 7.668407242533704e-09,
         "vamp2_hard": 3.996382701414859,
-        "vamp2_opt": 3.9963827165272003
+        "vamp2_opt": 3.9963827165272003,
+        "vamp2_opt_top_alg": 3.9963827165272003
       },
       "planted_sizes": [
         4,
@@ -219,6 +223,7 @@
           0.009290585598745682,
           0.007826818403387087
         ],
+        "is_psd": true,
         "kyfan_deficit": 1.0690328622331435e-09,
         "kyfan_opt": 4.9985770048484754,
         "pcr3107_checks": [
@@ -285,7 +290,8 @@
         ],
         "sin_theta_sq": 1.0730127897318198e-09,
         "vamp2_hard": 4.997154557877206,
-        "vamp2_opt": 4.99715456001447
+        "vamp2_opt": 4.99715456001447,
+        "vamp2_opt_top_alg": 4.99715456001447
       },
       "planted_sizes": [
         6,
@@ -321,6 +327,7 @@
           0.004686787406548762,
           0.003530985146148364
         ],
+        "is_psd": true,
         "kyfan_deficit": 2.646212138301962e-10,
         "kyfan_opt": 5.999143795351973,
         "pcr3107_checks": [
@@ -399,7 +406,8 @@
         ],
         "sin_theta_sq": 2.6505286854217047e-10,
         "vamp2_hard": 5.998287764204015,
-        "vamp2_opt": 5.998287764733158
+        "vamp2_opt": 5.998287764733158,
+        "vamp2_opt_top_alg": 5.998287764733158
       },
       "planted_sizes": [
         12,
@@ -413,5 +421,29 @@
   ],
   "status": "PROVED_AND_VERIFIED",
   "theorem": "T1",
-  "title": "Exact coarse-graining chain rule, Ky Fan / Davis-Kahan / VAMP-2 metastability, QSD bridge, CK defect, and O(K^3) PCCA+"
+  "title": "Exact coarse-graining chain rule, Ky Fan / Davis-Kahan / VAMP-2 metastability, QSD bridge, CK defect, and O(K^3) PCCA+",
+  "vamp2_negative_eigenvalue_audit": {
+    "coincides_with_top_alg_when_psd": true,
+    "corrected_top2_sv_sq_sum": "109/100",
+    "eigenvalues_exact": [
+      "1",
+      "0",
+      "-3/10"
+    ],
+    "matrix": "J/3 - (3/10) v v^T, v = (1,-1,0)/sqrt(2)",
+    "naive_top2_algebraic_sq_sum": "1",
+    "partition": [
+      [
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "satisfies_corrected_sv_bound": true,
+    "vamp2_decimal": "[1.05062500000 +/- 3e-16]",
+    "vamp2_exact_rational": "1681/1600",
+    "violates_naive_top2_algebraic": true
+  }
 }

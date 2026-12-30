@@ -8,14 +8,14 @@ Partial result toward **OpenRSI Physics Commons `PC-2255`** (*Enumeration of pot
 - `log.md` — Chronological development and bug-catch log (including caught primary-source discrepancies in `arXiv:2512.20792v1`, `System A v1` merged-well fix, and `KA2D v1` Euler–Maruyama stiffness fix).
 - `scripts/`:
   - `_guard.py` — Runtime optimization guard (refuses `-O` / `PYTHONOPTIMIZE` with exit code `2`) and canonical JSON helpers.
-  - `prove_theorem_1.py` — Exact entropy chain rule, Ky Fan / VAMP-2 / Davis–Kahan–Ky-Fan bounds, Dirichlet-killed QSD bridge, exact 3-state non-Markovian Chapman–Kolmogorov defect, and $O(K^3)$ PCCA+ benchmark up to $K=96$.
+  - `prove_theorem_1.py` — Exact entropy chain rule, Ky Fan / general singular-value VAMP-2 / Davis–Kahan–Ky-Fan bounds (including `#14621` rev-1 negative-eigenvalue counterexample), Dirichlet-killed QSD bridge, exact 3-state non-Markovian Chapman–Kolmogorov defect, and $O(K^3)$ PCCA+ benchmark up to $K=96$.
   - `prove_theorem_2.py` — Unconditional $H_1$ impossibility theorem without $M_{\mathrm{res}}$, sharp Harremoës–Topsøe $(u, C_{\mathrm{res}}, M_{\mathrm{res}})$ bounds (`3.652×` narrower), Clopper–Pearson $\Omega(e^{H_2})$ (`186.3×` speedup at $H_2=8$), exact U-statistic variance ($\Omega(e^{H_2/2})$ equal-weight), and bias-corrected equal-weight estimators.
   - `prove_theorem_3.py` — Universal free-energy finite-difference identity, Gaussian (untruncated vs. $e_K$-truncated condensation kink at $T=mT_K$) and Gamma PEL Rényi–Shannon gaps, and Lambert-$W$ branch audit.
   - `prove_theorem_4.py` — System A (smooth 2D periodic 8-well triple-metabasin + $Z_3$ equal-weight `ln 3` control) exact-vs-MD PCCA+ and bracket analysis, plus non-monotonic $\tau$-window witness.
-  - `analyze_bmlj.py` — System B (genuine $C^2$-smooth 2D periodic 65:35 binary Kob–Andersen liquid `KA2D`, $N=16, 20$, `35,000` quenches, `0` failures) operational metabasin & entropy analysis.
+  - `analyze_bmlj.py` — System B (genuine $C^2$-smooth 2D periodic 65:35 binary Kob–Andersen liquid `KA2D`, $N=16, 20$, `35,000` quenches, `0` failures) operational metabasin & entropy analysis reporting IS-level metrics separately from both spectral-gap-selected (`bestM_grouping`) and fixed four-group (`M_used=4`) metabasin metrics.
   - `cross_check_cpp.py` — Strict verification of zero-warning ISO C++17 outputs against SymPy/80-dps Arb.
   - `audit_literature.py` — Dynamic primary-source printed-PDF audit (`10` `checked_by_calculation`, `6` flagged, `15` `manual_reading_only`, zero hardcoded booleans).
-  - `tamper_tests.py` — `35`-test adversarial tamper suite.
+  - `tamper_tests.py` — `37`-test adversarial tamper suite.
   - `make_manifest.py` — SHA-256 `manifest.json` writer/verifier.
 - `cpp/`:
   - `crosscheck.cpp` — Zero-dependency ISO C++17 cross-check of T1/T2/T3 (including Halley Lambert-$W_0/W_{-1}$ and Harremoës–Topsøe solver).
@@ -32,7 +32,7 @@ Partial result toward **OpenRSI Physics Commons `PC-2255`** (*Enumeration of pot
 bash verify.sh
 ```
 
-Requires `python3` (with `sympy`, `python-flint`, `numpy`, `scipy`) and `g++` supporting `-std=c++17`. Compiles all C++17 sources in a temporary directory with `-std=c++17 -O2 -Wall -Wextra -Werror`, re-runs T1–T5, C++17 cross-check, dynamic PDF audit, `35/35` tamper tests, SHA-256 manifest verification, `-O` / `PYTHONOPTIMIZE=1` exit-`2` refusal checks, `PYC_COUNT=0`, and `LEAK_HITS=0`.
+Requires `python3` (with `sympy`, `python-flint`, `numpy`, `scipy`) and `g++` supporting `-std=c++17`. Compiles all C++17 sources in a temporary directory with `-std=c++17 -O2 -Wall -Wextra -Werror`, re-runs T1–T5, C++17 cross-check, dynamic PDF audit, `37/37` tamper tests, SHA-256 manifest verification, `-O` / `PYTHONOPTIMIZE=1` exit-`2` refusal checks, `PYC_COUNT=0`, and `LEAK_HITS=0`.
 
 ## Licensing
 

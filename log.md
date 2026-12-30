@@ -30,6 +30,10 @@ Chronological record of research, literature audit, mathematical derivations, ca
   - All T1-T5, 0-warning C++17 diff, cross-check, and audit passed inside `verify.sh` Run 1; `tamper_tests.py` had a double-negative (`expect_fail` wrapping `assert proc.returncode != 0`) on `manifest_*` and `cpp_tamper`. Removed the double-negative so non-zero rejection codes are recorded directly.
 - **Slurm gate `64184902` (packed in `dbgPackG = 64186634`) catch (2026-12-30):**
   - `manifest_modify`, `manifest_delete`, and `manifest_extra` passed; `manifest_pyc` caught that `make_manifest.py` skipped `__pycache__/` before scanning `*.pyc`. Updated `make_manifest.py` to reject `__pycache__` and `*.pyc` explicitly.
+- **Reviewer `#14621` revision-1 (`#issuecomment-8213940761`) repair (2026-12-30):**
+  - **Point 1 (VAMP-2 bound for non-PSD `P_tau`):** Generalized `vamp2_opt` in `prove_theorem_1.py` and `proof.md` from `sum_{k=1}^M lambda_k^2` (algebraic order, valid for `P_tau >= 0`) to `sum_{k=1}^M sigma_(k)^2` (`M` largest squared eigenvalues). Added SymPy + 80-dps Arb verification of `P = J/3 - (3/10) v v^T` (`v = (1,-1,0)/sqrt(2)`, partition `{{1},{2,3}}`: `VAMP-2 = 1681/1600 = 1.050625 > 1`, `<= 109/100 = 1.09`) and tamper test `t1_vamp2_neg_eig_naive_bound_rejected`. Noted all empirical `KA2D` count matrices have `is_psd = false`.
+  - **Point 2 (`KA2D` `M_used=4` vs `bestM` and IS vs MB entropy labels):** Updated `analyze_bmlj.py` to compute and store `bestM_grouping` (at `M = best_gap_M`) explicitly alongside the fixed four-group (`M_used = 4`) fields, added explicit IS-level gap percentage labels (`scope_label: inherent_structure_level_not_metabasin`), added tamper test `t5_bestM_chain_rule_broken` (`37/37` total), and updated `proof.md` and `#14621` to report IS, `M = bestM`, and `M = 4` values in separate unambiguous lists.
+
 
 
 

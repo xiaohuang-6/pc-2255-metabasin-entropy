@@ -1,4 +1,4 @@
-"""Adversarial tamper test suite (34 tests) for PC-2255.
+"""Adversarial tamper test suite (37 tests) for PC-2255.
 
 Verifies that runtime optimization guards, manifest integrity checks,
 exact theorem invariants, C++17 cross-checks, and dynamic literature-audit
@@ -112,6 +112,9 @@ def main() -> None:
     results.append(expect_fail("t1_vamp2_bound_violated", lambda: _assert(t1["spectral_benchmarks"][0]["metrics"]["vamp2_hard"] + 0.5 <= t1["spectral_benchmarks"][0]["metrics"]["vamp2_opt"])))
     results.append(expect_fail("t1_davis_kahan_violated", lambda: _assert(t1["spectral_benchmarks"][0]["metrics"]["sin_theta_sq"] + 0.1 <= t1["spectral_benchmarks"][0]["metrics"]["davis_kahan_bound"])))
     results.append(expect_fail("t1_ck_defect_wrong_sign", lambda: _assert(parse_mid(t1["nonmarkov_ck_defect"]["witness_d2_G2_arb"]) > 0.0)))
+    vn = t1["vamp2_negative_eigenvalue_audit"]
+    assert vn["violates_naive_top2_algebraic"] and vn["satisfies_corrected_sv_bound"]
+    results.append(expect_fail("t1_vamp2_neg_eig_naive_bound_rejected", lambda: _assert(parse_mid(vn["vamp2_decimal"]) <= float(vn["naive_top2_algebraic_sq_sum"]))))
 
     # --- Group D: T2 invariant tamper tests (5 tests) ---
     results.append(expect_fail("t2_ht_swapped_bounds", lambda: _assert(sharp_h1_given_c_M(0.25, 20)[0] > sharp_h1_given_c_M(0.25, 20)[1])))
@@ -132,6 +135,9 @@ def main() -> None:
     first_t5 = next(iter(t5["runs"].values()))
     results.append(expect_fail("t5_C2_continuity_broken", lambda: _assert(first_t5["C2_verification"]["rc_v_err"] > 1e-3)))
     results.append(expect_fail("t5_chain_rule_broken", lambda: _assert(abs((first_t5["lag_scan"][0]["S_MB_active"] + first_t5["lag_scan"][0]["H_IS_given_MB_active"] + 0.05) - first_t5["lag_scan"][0]["S_IS_active"]) < 1e-9)))
+    bmg = first_t5["lag_scan"][0]["bestM_grouping"]
+    assert bmg["M_used"] == first_t5["lag_scan"][0]["best_gap_M"]
+    results.append(expect_fail("t5_bestM_chain_rule_broken", lambda: _assert(abs((bmg["S_MB_active"] + bmg["H_IS_given_MB_active"] + 0.05) - bmg["S_IS_active"]) < 1e-9)))
     results.append(expect_fail("cpp_t1_chain_perturbed", lambda: _assert(abs((float(cpp["t1_Sc_MB"]) + 0.01) - parse_mid(t1["chain_rule"]["arb_witness_S_conf_MB"])) < 1e-12)))
     results.append(expect_fail("audit_aud01_flag_flipped", lambda: _assert(all(c["flagged"] is False for c in aud["checked_by_calculation"]))))
 
@@ -154,7 +160,7 @@ def main() -> None:
     results.append(cpp_tamper())
 
     # Sanity check every single test recorded rejected=True
-    assert len(results) >= 34
+    assert len(results) >= 37
     assert all(r["rejected"] for r in results)
     print(f"TAMPER TESTS PASSED: {len(results)}/{len(results)} rejected")
 
