@@ -1,4 +1,4 @@
-"""Adversarial tamper test suite (37 tests) for PC-2255.
+"""Adversarial tamper test suite (39 tests) for PC-2255.
 
 Verifies that runtime optimization guards, manifest integrity checks,
 exact theorem invariants, C++17 cross-checks, and dynamic literature-audit
@@ -138,6 +138,17 @@ def main() -> None:
     bmg = first_t5["lag_scan"][0]["bestM_grouping"]
     assert bmg["M_used"] == first_t5["lag_scan"][0]["best_gap_M"]
     results.append(expect_fail("t5_bestM_chain_rule_broken", lambda: _assert(abs((bmg["S_MB_active"] + bmg["H_IS_given_MB_active"] + 0.05) - bmg["S_IS_active"]) < 1e-9)))
+    # Ensure invalid i.i.d. correlated-trajectory bracket keys were removed from results_t5.json
+    forbidden_keys = {"H2_hoeffding_bracket_full", "H2_cp_bracket_full", "H1_uncond_lo_plugin_full", "H1_pcr_cond_hi_Mres_obs", "H1_ht_cond_hi_Mres_obs", "n_eff_bracket_demo"}
+    for r_t5 in t5["runs"].values():
+        for l_t5 in r_t5["lag_scan"]:
+            assert not (forbidden_keys & set(l_t5.keys()))
+            assert not (forbidden_keys & set(l_t5["bestM_grouping"].keys()))
+    results.append(expect_fail("t5_no_invalid_iid_brackets", lambda: _assert("H2_cp_bracket_full" in first_t5["lag_scan"][0])))
+    # Ensure T=0.45 one-way-jump partition is explicitly flagged as non-equilibrated
+    t45_bm = t5["runs"]["ka2d_N16_T045"]["lag_scan"][0]["bestM_grouping"]
+    assert t45_bm["total_off_diag_exchanges"] == 1 and (not t45_bm["bidirectional_equilibration_sufficient"])
+    results.append(expect_fail("t5_T045_not_claimed_equilibrated", lambda: _assert(t45_bm["bidirectional_equilibration_sufficient"] is True)))
     results.append(expect_fail("cpp_t1_chain_perturbed", lambda: _assert(abs((float(cpp["t1_Sc_MB"]) + 0.01) - parse_mid(t1["chain_rule"]["arb_witness_S_conf_MB"])) < 1e-12)))
     results.append(expect_fail("audit_aud01_flag_flipped", lambda: _assert(all(c["flagged"] is False for c in aud["checked_by_calculation"]))))
 
@@ -160,7 +171,7 @@ def main() -> None:
     results.append(cpp_tamper())
 
     # Sanity check every single test recorded rejected=True
-    assert len(results) >= 37
+    assert len(results) >= 39
     assert all(r["rejected"] for r in results)
     print(f"TAMPER TESTS PASSED: {len(results)}/{len(results)} rejected")
 

@@ -310,9 +310,27 @@
       "M_res": 20,
       "c_res": 0.0025,
       "c_tilde": 0.25,
+      "data_estimable_CP_cr_demo_Npair5000_u010_known": {
+        "HT_CP_res_H1_lower": 0.3243143281230596,
+        "HT_CP_res_H1_upper": 0.4941986024645408,
+        "N_pair": 5000,
+        "c_tilde_interval": [
+          0.1240710769602805,
+          0.4188560186045312
+        ],
+        "cr_cp_95_interval": [
+          0.0012407107696028052,
+          0.004188560186045313
+        ],
+        "k_res_same_group_hits": 12,
+        "width_ratio_pcr_over_HT_CP": 1.7633958676671426
+      },
+      "extra_assumption_note": "Oracle comparison assuming residual collision sum c_r = 0.0025 is known exactly (extra side information not used by PCR-3107 and not directly given by finite samples for unobserved groups). Without a c_r constraint it reduces identically to PCR-3107 (1.000x).",
       "pcr3107_res_H1_lower": 0.23025850929940456,
       "pcr3107_res_H1_upper": 0.5298317366548037,
+      "requires_exact_known_c_r": true,
       "u": 0.1,
+      "unconstrained_cr_width_ratio_pcr_over_HT": 0.9999999999999998,
       "width_ratio_pcr_over_HT": 3.652350311176898
     },
     "slsqp_M10_c025_match_err": 6.661338147750939e-16,

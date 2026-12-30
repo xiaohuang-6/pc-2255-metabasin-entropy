@@ -37,7 +37,7 @@ python3 "$REPO/scripts/analyze_bmlj.py"
 python3 "$REPO/scripts/cross_check_cpp.py"
 python3 "$REPO/scripts/audit_literature.py"
 
-# 4. Run 37 adversarial tamper tests
+# 4. Run 39 adversarial tamper tests
 python3 "$REPO/scripts/tamper_tests.py"
 
 # 5. Verify SHA-256 manifest, zero .pyc files, zero leak hits

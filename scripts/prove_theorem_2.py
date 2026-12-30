@@ -214,6 +214,25 @@ def verify_harremoes_topsoe_kkt() -> dict:
     assert ht_res_upper < pcr3107_res_upper
     assert ht_res_lower > pcr3107_res_lower
 
+    # Compare against (a) unconstrained c_tilde in [1/M_res, 1] (no c_r info -> reduces to PCR-3107!)
+    # and (b) finite-sample i.i.d. pair Clopper-Pearson interval [c_r^-, c_r^+] at N_pair=5000 (u=0.10 known,
+    # residual collision hits k_r = round(5000 * 0.0025) = 12, alpha=0.05).
+    ht_uncon_lo, ht_uncon_hi = sharp_h1_interval_over_c(1.0 / M_res, 1.0, M_res)
+    uncon_res_lo = u * (math.log(1.0 / u) + ht_uncon_lo)
+    uncon_res_hi = u * (math.log(1.0 / u) + ht_uncon_hi)
+    n_pair_cr = 5000
+    k_cr = int(round(n_pair_cr * 0.0025))  # 12 hits (expectation 12.5)
+    cr_lo_cp = float(stats.beta.ppf(0.025, k_cr, n_pair_cr - k_cr + 1))
+    cr_hi_cp = float(stats.beta.ppf(0.975, k_cr + 1, n_pair_cr - k_cr))
+    ct_lo_cp = max(1.0 / M_res, cr_lo_cp / (u * u))
+    ct_hi_cp = min(1.0, cr_hi_cp / (u * u))
+    ht_cp_lo, ht_cp_hi = sharp_h1_interval_over_c(ct_lo_cp, ct_hi_cp, M_res)
+    cp_res_lo = u * (math.log(1.0 / u) + ht_cp_lo)
+    cp_res_hi = u * (math.log(1.0 / u) + ht_cp_hi)
+    pcr_width = pcr3107_res_upper - pcr3107_res_lower
+    assert abs((uncon_res_hi - uncon_res_lo) - pcr_width) < 1e-12
+    assert (cp_res_hi - cp_res_lo) > (ht_res_upper - ht_res_lower)
+
     # Check exact extremal structure note: for M=10, c_tilde=0.25, check SLSQP
     q_init = np.array([0.4] + [0.6 / 9] * 9)
     res_max = opt.minimize(
@@ -244,11 +263,27 @@ def verify_harremoes_topsoe_kkt() -> dict:
             "M_res": M_res,
             "c_res": 0.0025,
             "c_tilde": c_tilde,
+            "requires_exact_known_c_r": True,
+            "extra_assumption_note": (
+                "Oracle comparison assuming residual collision sum c_r = 0.0025 is known exactly "
+                "(extra side information not used by PCR-3107 and not directly given by finite samples "
+                "for unobserved groups). Without a c_r constraint it reduces identically to PCR-3107 (1.000x)."
+            ),
             "pcr3107_res_H1_lower": pcr3107_res_lower,
             "HT_res_H1_lower": ht_res_lower,
             "HT_res_H1_upper": ht_res_upper,
             "pcr3107_res_H1_upper": pcr3107_res_upper,
-            "width_ratio_pcr_over_HT": (pcr3107_res_upper - pcr3107_res_lower) / (ht_res_upper - ht_res_lower),
+            "width_ratio_pcr_over_HT": pcr_width / (ht_res_upper - ht_res_lower),
+            "unconstrained_cr_width_ratio_pcr_over_HT": pcr_width / (uncon_res_hi - uncon_res_lo),
+            "data_estimable_CP_cr_demo_Npair5000_u010_known": {
+                "N_pair": n_pair_cr,
+                "k_res_same_group_hits": k_cr,
+                "cr_cp_95_interval": [cr_lo_cp, cr_hi_cp],
+                "c_tilde_interval": [ct_lo_cp, ct_hi_cp],
+                "HT_CP_res_H1_lower": cp_res_lo,
+                "HT_CP_res_H1_upper": cp_res_hi,
+                "width_ratio_pcr_over_HT_CP": pcr_width / (cp_res_hi - cp_res_lo),
+            },
         },
     }
 

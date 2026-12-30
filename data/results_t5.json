@@ -40,18 +40,7 @@
       },
       "lag_scan": [
         {
-          "H1_ht_cond_hi_Mres_obs": 0.6958139886454915,
-          "H1_pcr_cond_hi_Mres_obs": 0.6958139886454915,
-          "H1_uncond_lo_plugin_full": 0.6958139886454915,
           "H2_MB_active": 0.43099398585358534,
-          "H2_cp_bracket_full": [
-            0.3859938588153333,
-            0.48039077006279196
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.3660296900608182,
-            0.49758658528333766
-          ],
           "H_IS_given_MB_active": 0.22805586430790176,
           "M_used": 4,
           "Q_trace": 3.9700379050060874,
@@ -59,24 +48,26 @@
           "S_MB_active": 0.6958139886454915,
           "active_K": 24,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.5082590703956997,
-            "H1_pcr_cond_hi_Mres_obs": 0.5082590703956997,
-            "H1_uncond_lo_plugin_full": 0.5082590703956997,
             "H2_MB_active": 0.39574766027546704,
-            "H2_cp_bracket_full": [
-              0.3532447707181307,
-              0.44289932433406237
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.3329640870747348,
-              0.45995831343470256
-            ],
             "H_IS_given_MB_active": 0.41561078255769335,
             "M_used": 2,
             "Q_trace": 1.9993879264044865,
             "S_IS_active": 0.9238698529533931,
             "S_MB_active": 0.5082590703956997,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.057295351555745375,
+            "directed_group_counts": [
+              [
+                3970,
+                0
+              ],
+              [
+                1,
+                1028
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.11251141012023269,
             "gap_pct_of_S_MB_active": 22.13662611719612,
             "group_sizes": [
@@ -89,18 +80,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9998639763170045,
-            "n_eff_bracket_demo": 1250,
+            "min_directed_entry_count": 0,
+            "min_directed_exit_count": 0,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.35628792399038905,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.0029118665632870133,
+            "total_off_diag_exchanges": 1,
             "vamp2_hard": 1.9987762274430594,
             "vamp2_opt": 1.9997279711364517
           },
           "best_gap_M": 2,
           "best_gap_ratio": 62.08274863714623,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 0.3359630093713472,
+          "directed_group_counts": [
+            [
+              3968,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              630,
+              1,
+              4
+            ],
+            [
+              0,
+              1,
+              126,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              265
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             1.0000000000000002,
             0.9998639763170039,
@@ -128,29 +150,20 @@
           "kyfan_opt": 3.97415475235695,
           "lag_samples": 1,
           "lag_time": 0.12,
-          "n_eff_bracket_demo": 1250,
+          "min_directed_entry_count": 1,
+          "min_directed_exit_count": 0,
           "pcr3107_loose_pass_count": 1,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.37441908419926606,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.04167057797970897,
+          "total_off_diag_exchanges": 10,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.9405780698919077,
           "vamp2_opt": 3.9486788995365307
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.6776848136225193,
-          "H1_pcr_cond_hi_Mres_obs": 0.6776848136225193,
-          "H1_uncond_lo_plugin_full": 0.6776848136225193,
           "H2_MB_active": 0.42570306546534403,
-          "H2_cp_bracket_full": [
-            0.38026206236341714,
-            0.47383476389155793
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.36107073994421685,
-            0.4919323605917739
-          ],
           "H_IS_given_MB_active": 0.2461386425292229,
           "M_used": 4,
           "Q_trace": 3.868772090511677,
@@ -158,24 +171,26 @@
           "S_MB_active": 0.6776848136225193,
           "active_K": 24,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.5081795315593554,
-            "H1_pcr_cond_hi_Mres_obs": 0.5081795315593554,
-            "H1_uncond_lo_plugin_full": 0.5081795315593554,
             "H2_MB_active": 0.3956447129836559,
-            "H2_cp_bracket_full": [
-              0.35213645601181204,
-              0.44162900987506715
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.3328674041616773,
-              0.45984853936224
-            ],
             "H_IS_given_MB_active": 0.41564392459238686,
             "M_used": 2,
             "Q_trace": 1.9987753481853199,
             "S_IS_active": 0.9238234561517421,
             "S_MB_active": 0.5081795315593554,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.05732473155372688,
+            "directed_group_counts": [
+              [
+                3969,
+                0
+              ],
+              [
+                2,
+                1027
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.11253481857569947,
             "gap_pct_of_S_MB_active": 22.144697215644428,
             "group_sizes": [
@@ -188,18 +203,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9997189279546024,
-            "n_eff_bracket_demo": 1250,
+            "min_directed_entry_count": 0,
+            "min_directed_exit_count": 0,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.32899102039229794,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.0029066203663709045,
+            "total_off_diag_exchanges": 2,
             "vamp2_hard": 1.9975521961427067,
             "vamp2_opt": 1.9994379349106994
           },
           "best_gap_M": 2,
           "best_gap_ratio": 59.562409504838875,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 3.851818903973646,
+          "directed_group_counts": [
+            [
+              3969,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              694,
+              2,
+              17
+            ],
+            [
+              0,
+              2,
+              125,
+              0
+            ],
+            [
+              2,
+              15,
+              0,
+              172
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             0.9999999999999997,
             0.9997189279546033,
@@ -227,29 +273,20 @@
           "kyfan_opt": 3.94933273510073,
           "lag_samples": 2,
           "lag_time": 0.24,
-          "n_eff_bracket_demo": 1250,
+          "min_directed_entry_count": 2,
+          "min_directed_exit_count": 0,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 0.045820962478069036,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.2557077420208399,
+          "total_off_diag_exchanges": 38,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.7504177532360745,
           "vamp2_opt": 3.9000777981881245
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.6775198725439863,
-          "H1_pcr_cond_hi_Mres_obs": 0.6775198725439863,
-          "H1_uncond_lo_plugin_full": 0.6775198725439863,
           "H2_MB_active": 0.4254764124908576,
-          "H2_cp_bracket_full": [
-            0.363397384773261,
-            0.49676151013421743
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.3338344929017163,
-            0.5204549914596535
-          ],
           "H_IS_given_MB_active": 0.2462105791365245,
           "M_used": 4,
           "Q_trace": 3.7709603157150067,
@@ -257,24 +294,26 @@
           "S_MB_active": 0.6775198725439863,
           "active_K": 24,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.5080202946456653,
-            "H1_pcr_cond_hi_Mres_obs": 0.5080202946456653,
-            "H1_uncond_lo_plugin_full": 0.5080202946456653,
             "H2_MB_active": 0.39543866475233497,
-            "H2_cp_bracket_full": [
-              0.3349923928232096,
-              0.4623318450441489
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.3063913469666754,
-              0.4874732635845999
-            ],
             "H_IS_given_MB_active": 0.4157101570348454,
             "M_used": 2,
             "Q_trace": 1.9975486750652518,
             "S_IS_active": 0.9237304516805107,
             "S_MB_active": 0.5080202946456653,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.056654557606491435,
+            "directed_group_counts": [
+              [
+                3967,
+                0
+              ],
+              [
+                4,
+                1025
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.11258162989333037,
             "gap_pct_of_S_MB_active": 22.16085283991537,
             "group_sizes": [
@@ -287,18 +326,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.999364634050282,
-            "n_eff_bracket_demo": 625,
+            "min_directed_entry_count": 0,
+            "min_directed_exit_count": 0,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.2658063549561217,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.004306286333684017,
+            "total_off_diag_exchanges": 4,
             "vamp2_hard": 1.9951033591244394,
             "vamp2_opt": 1.9987296717904544
           },
           "best_gap_M": 2,
           "best_gap_ratio": 51.4483824898966,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 6.827295548696445,
+          "directed_group_counts": [
+            [
+              3967,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              680,
+              4,
+              29
+            ],
+            [
+              0,
+              4,
+              123,
+              0
+            ],
+            [
+              4,
+              25,
+              0,
+              160
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             1.0,
             0.9993646340502825,
@@ -326,29 +396,20 @@
           "kyfan_opt": 3.908092647815837,
           "lag_samples": 4,
           "lag_time": 0.48,
-          "n_eff_bracket_demo": 625,
+          "min_directed_entry_count": 4,
+          "min_directed_exit_count": 0,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 0.0011951964277455193,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.25902217342254863,
+          "total_off_diag_exchanges": 66,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.5795724305279233,
           "vamp2_opt": 3.8206862596028763
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.6940998078423403,
-          "H1_pcr_cond_hi_Mres_obs": 0.6940998078423403,
-          "H1_uncond_lo_plugin_full": 0.6940998078423403,
           "H2_MB_active": 0.4292637386876344,
-          "H2_cp_bracket_full": [
-            0.3413469360809243,
-            0.5327238610291327
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.2986608869662928,
-            0.5670644860005879
-          ],
           "H_IS_given_MB_active": 0.22944378867080628,
           "M_used": 4,
           "Q_trace": 3.8123981142407923,
@@ -356,24 +417,26 @@
           "S_MB_active": 0.6940998078423403,
           "active_K": 24,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.5077011824767137,
-            "H1_pcr_cond_hi_Mres_obs": 0.5077011824767137,
-            "H1_uncond_lo_plugin_full": 0.5077011824767137,
             "H2_MB_active": 0.39502595278610203,
-            "H2_cp_bracket_full": [
-              0.311961279748925,
-              0.49408220373803746
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.2685525286440213,
-              0.5278661160849147
-            ],
             "H_IS_given_MB_active": 0.41584241403643285,
             "M_used": 2,
             "Q_trace": 1.995089242346923,
             "S_IS_active": 0.9235435965131465,
             "S_MB_active": 0.5077011824767137,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.05976047653720175,
+            "directed_group_counts": [
+              [
+                3963,
+                0
+              ],
+              [
+                8,
+                1021
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.11267522969061167,
             "gap_pct_of_S_MB_active": 22.19321789658815,
             "group_sizes": [
@@ -386,18 +449,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9987140649173396,
-            "n_eff_bracket_demo": 312,
+            "min_directed_entry_count": 0,
+            "min_directed_exit_count": 0,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.3190691558616631,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.005762539694670776,
+            "total_off_diag_exchanges": 8,
             "vamp2_hard": 1.9902026002345732,
             "vamp2_opt": 1.9974297834637162
           },
           "best_gap_M": 2,
           "best_gap_ratio": 48.16867280728088,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 1.887043988580545,
+          "directed_group_counts": [
+            [
+              3963,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              605,
+              8,
+              22
+            ],
+            [
+              0,
+              8,
+              119,
+              0
+            ],
+            [
+              8,
+              14,
+              0,
+              245
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             0.9999999999999996,
             0.9987140649173389,
@@ -425,29 +519,20 @@
           "kyfan_opt": 3.8404775523270898,
           "lag_samples": 8,
           "lag_time": 0.96,
-          "n_eff_bracket_demo": 312,
+          "min_directed_entry_count": 8,
+          "min_directed_exit_count": 0,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.09468903643436344,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.11814658705260517,
+          "total_off_diag_exchanges": 60,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.6427260238231574,
           "vamp2_opt": 3.694066217488131
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.6982068251852547,
-          "H1_pcr_cond_hi_Mres_obs": 0.6982068251852547,
-          "H1_uncond_lo_plugin_full": 0.6982068251852547,
           "H2_MB_active": 0.43243274191422443,
-          "H2_cp_bracket_full": [
-            0.31104550702775396,
-            0.5874567644392807
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.2465594810757026,
-            0.6340916474169248
-          ],
           "H_IS_given_MB_active": 0.22495965392065495,
           "M_used": 4,
           "Q_trace": 3.660946089774101,
@@ -455,24 +540,26 @@
           "S_MB_active": 0.6982068251852547,
           "active_K": 24,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.5076041286958352,
-            "H1_pcr_cond_hi_Mres_obs": 0.5076041286958352,
-            "H1_uncond_lo_plugin_full": 0.5076041286958352,
             "H2_MB_active": 0.3949004875205524,
-            "H2_cp_bracket_full": [
-              0.2794971679329972,
-              0.5408123375125413
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.21529510436494143,
-              0.5883626426015643
-            ],
             "H_IS_given_MB_active": 0.4155623504100745,
             "M_used": 2,
             "Q_trace": 1.9901601711506345,
             "S_IS_active": 0.9231664791059095,
             "S_MB_active": 0.5076041286958352,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.06122296282293552,
+            "directed_group_counts": [
+              [
+                3953,
+                0
+              ],
+              [
+                16,
+                1015
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.11270364117528275,
             "gap_pct_of_S_MB_active": 22.203058407906816,
             "group_sizes": [
@@ -485,18 +572,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9970454712504584,
-            "n_eff_bracket_demo": 156,
+            "min_directed_entry_count": 0,
+            "min_directed_exit_count": 0,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.31161719752254463,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.009111690246547566,
+            "total_off_diag_exchanges": 16,
             "vamp2_hard": 1.980417164533054,
             "vamp2_opt": 1.9940996717410486
           },
           "best_gap_M": 2,
           "best_gap_ratio": 39.06451588283045,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 2.7896511830253305,
+          "directed_group_counts": [
+            [
+              3946,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              581,
+              16,
+              38
+            ],
+            [
+              0,
+              16,
+              111,
+              0
+            ],
+            [
+              16,
+              22,
+              0,
+              238
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             1.0000000000000002,
             0.9970454712504587,
@@ -524,29 +642,20 @@
           "kyfan_opt": 3.7056307375895363,
           "lag_samples": 16,
           "lag_time": 1.92,
-          "n_eff_bracket_demo": 156,
+          "min_directed_entry_count": 16,
+          "min_directed_exit_count": 0,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.02183271325126107,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.19598731709716255,
+          "total_off_diag_exchanges": 108,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.3790554706931046,
           "vamp2_opt": 3.455566462057318
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.6835902007277836,
-          "H1_pcr_cond_hi_Mres_obs": 0.6835902007277836,
-          "H1_uncond_lo_plugin_full": 0.6835902007277836,
           "H2_MB_active": 0.4271924361695457,
-          "H2_cp_bracket_full": [
-            0.2562804320547147,
-            0.6508851492233874
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.1648411750689818,
-            0.7241476761112479
-          ],
           "H_IS_given_MB_active": 0.23880823549688585,
           "M_used": 4,
           "Q_trace": 3.3748770003958155,
@@ -554,24 +663,26 @@
           "S_MB_active": 0.6835902007277836,
           "active_K": 24,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.5082258903252239,
-            "H1_pcr_cond_hi_Mres_obs": 0.5082258903252239,
-            "H1_uncond_lo_plugin_full": 0.5082258903252239,
             "H2_MB_active": 0.39570471311422944,
-            "H2_cp_bracket_full": [
-              0.22805361388087755,
-              0.6011858493513369
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.1405320342585299,
-              0.6819995569713039
-            ],
             "H_IS_given_MB_active": 0.4141725458994454,
             "M_used": 2,
             "Q_trace": 1.9802896837244086,
             "S_IS_active": 0.9223984362246693,
             "S_MB_active": 0.5082258903252239,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.05982569583027762,
+            "directed_group_counts": [
+              [
+                3930,
+                0
+              ],
+              [
+                32,
+                1006
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.11252117721099447,
             "gap_pct_of_S_MB_active": 22.139993131595464,
             "group_sizes": [
@@ -584,18 +695,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9928100138973768,
-            "n_eff_bracket_demo": 78,
+            "min_directed_entry_count": 0,
+            "min_directed_exit_count": 0,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0,
             "pcr3107_strict_min_s": 0.31822121712770035,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.012912367935314473,
+            "total_off_diag_exchanges": 32,
             "vamp2_hard": 1.9609678640165011,
             "vamp2_opt": 1.9856717236949095
           },
           "best_gap_M": 2,
           "best_gap_ratio": 30.10716932154977,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 2.0359233520018902,
+          "directed_group_counts": [
+            [
+              3930,
+              0,
+              0,
+              0
+            ],
+            [
+              32,
+              592,
+              28,
+              49
+            ],
+            [
+              0,
+              32,
+              95,
+              0
+            ],
+            [
+              0,
+              45,
+              4,
+              161
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             1.0000000000000002,
             0.9928100138973776,
@@ -623,12 +765,14 @@
           "kyfan_opt": 3.4765003149198117,
           "lag_samples": 32,
           "lag_time": 3.84,
-          "n_eff_bracket_demo": 78,
+          "min_directed_entry_count": 32,
+          "min_directed_exit_count": 0,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 0.004422033788391029,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.15570918209396478,
+          "total_off_diag_exchanges": 190,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 2.9380283078938723,
           "vamp2_opt": 3.0898154102115125
@@ -680,18 +824,7 @@
       },
       "lag_scan": [
         {
-          "H1_ht_cond_hi_Mres_obs": 0.2196736970514157,
-          "H1_pcr_cond_hi_Mres_obs": 0.2196736970514157,
-          "H1_uncond_lo_plugin_full": 0.2196736970514157,
           "H2_MB_active": 0.08547435608073417,
-          "H2_cp_bracket_full": [
-            0.06942754940558997,
-            0.10406740854931847
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.04402296102108441,
-            0.12712443652918204
-          ],
           "H_IS_given_MB_active": 0.17827262564898494,
           "M_used": 4,
           "Q_trace": 3.8443640756952,
@@ -699,24 +832,26 @@
           "S_MB_active": 0.2196736970514157,
           "active_K": 21,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.17477008521158693,
-            "H1_pcr_cond_hi_Mres_obs": 0.17477008521158693,
-            "H1_uncond_lo_plugin_full": 0.17477008521158693,
             "H2_MB_active": 0.08422699259674601,
-            "H2_cp_bracket_full": [
-              0.06817826191949754,
-              0.10252834432604432
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.04282621523287682,
-              0.12582405763625684
-            ],
             "H_IS_given_MB_active": 0.2231762374888137,
             "M_used": 2,
             "Q_trace": 1.9980189315830779,
             "S_IS_active": 0.39794632270040065,
             "S_MB_active": 0.17477008521158693,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.017910258041582815,
+            "directed_group_counts": [
+              [
+                5985,
+                0
+              ],
+              [
+                1,
+                263
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.09054309261484092,
             "gap_pct_of_S_MB_active": 51.80697400543355,
             "group_sizes": [
@@ -729,18 +864,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9985101669773544,
-            "n_eff_bracket_demo": 1562,
+            "min_directed_entry_count": 0,
+            "min_directed_exit_count": 0,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.8306610757406708,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.006699558925221449,
+            "total_off_diag_exchanges": 1,
             "vamp2_hard": 1.996041787798228,
             "vamp2_opt": 1.9970225535571442
           },
           "best_gap_M": 2,
           "best_gap_ratio": 19.409848371327403,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 3.5272191639524424,
+          "directed_group_counts": [
+            [
+              5985,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              110,
+              4,
+              2
+            ],
+            [
+              0,
+              3,
+              83,
+              1
+            ],
+            [
+              1,
+              3,
+              0,
+              57
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             0.9999999999999998,
             0.9985101669773536,
@@ -768,29 +934,20 @@
           "kyfan_opt": 3.923836762731872,
           "lag_samples": 1,
           "lag_time": 0.12,
-          "n_eff_bracket_demo": 1562,
+          "min_directed_entry_count": 1,
+          "min_directed_exit_count": 0,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.1502260501266347,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.5085562417268078,
+          "total_off_diag_exchanges": 14,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.7011693706070288,
           "vamp2_opt": 3.8506055718998105
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.2207776905891387,
-          "H1_pcr_cond_hi_Mres_obs": 0.2207776905891387,
-          "H1_uncond_lo_plugin_full": 0.2207776905891387,
           "H2_MB_active": 0.08536644430611513,
-          "H2_cp_bracket_full": [
-            0.06942754940558997,
-            0.10406740854931847
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.04391943067306597,
-            0.12701193556665372
-          ],
           "H_IS_given_MB_active": 0.17679055943037353,
           "M_used": 4,
           "Q_trace": 3.712654799254217,
@@ -798,24 +955,26 @@
           "S_MB_active": 0.2207776905891387,
           "active_K": 21,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.17454117229011856,
-            "H1_pcr_cond_hi_Mres_obs": 0.17454117229011856,
-            "H1_uncond_lo_plugin_full": 0.17454117229011856,
             "H2_MB_active": 0.08408100498396899,
-            "H2_cp_bracket_full": [
-              0.06817826191949754,
-              0.10252834432604432
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.042686147801840366,
-              0.12567186976709924
-            ],
             "H_IS_given_MB_active": 0.22302707772939362,
             "M_used": 2,
             "Q_trace": 1.996030634253568,
             "S_IS_active": 0.39756825001951224,
             "S_MB_active": 0.17454117229011856,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.028516220537601653,
+            "directed_group_counts": [
+              [
+                5984,
+                0
+              ],
+              [
+                2,
+                262
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.09046016730614957,
             "gap_pct_of_S_MB_active": 51.82740904007946,
             "group_sizes": [
@@ -828,18 +987,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9971646475230804,
-            "n_eff_bracket_demo": 1562,
+            "min_directed_entry_count": 0,
+            "min_directed_exit_count": 0,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0,
             "pcr3107_strict_min_s": 0.763469487268229,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.00810536912201365,
+            "total_off_diag_exchanges": 2,
             "vamp2_hard": 1.9920770243715653,
             "vamp2_opt": 1.9943373342698292
           },
           "best_gap_M": 2,
           "best_gap_ratio": 15.025524647768444,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 2.9299566369379346,
+          "directed_group_counts": [
+            [
+              5984,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              85,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              80,
+              7
+            ],
+            [
+              2,
+              5,
+              7,
+              73
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             1.0000000000000007,
             0.9971646475230803,
@@ -867,29 +1057,20 @@
           "kyfan_opt": 3.8813570800836508,
           "lag_samples": 2,
           "lag_time": 0.24,
-          "n_eff_bracket_demo": 1562,
+          "min_directed_entry_count": 2,
+          "min_directed_exit_count": 0,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 0.03786452316517277,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.4813683166207502,
+          "total_off_diag_exchanges": 26,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.4772819461925164,
           "vamp2_opt": 3.7698961445934103
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.21859759286024422,
-          "H1_pcr_cond_hi_Mres_obs": 0.21859759286024422,
-          "H1_uncond_lo_plugin_full": 0.21859759286024422,
           "H2_MB_active": 0.08501829845986161,
-          "H2_cp_bracket_full": [
-            0.06327342653956292,
-            0.11275770029774959
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.02607004010407815,
-            0.14441382095460387
-          ],
           "H_IS_given_MB_active": 0.1781161310595787,
           "M_used": 4,
           "Q_trace": 3.6150339469332193,
@@ -897,24 +1078,26 @@
           "S_MB_active": 0.21859759286024422,
           "active_K": 21,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.1740827265082788,
-            "H1_pcr_cond_hi_Mres_obs": 0.1740827265082788,
-            "H1_uncond_lo_plugin_full": 0.1740827265082788,
             "H2_MB_active": 0.08378888337193448,
-            "H2_cp_bracket_full": [
-              0.062083871129109375,
-              0.11115832902613283
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.024910961439490238,
-              0.1431092210071058
-            ],
             "H_IS_given_MB_active": 0.22263099741154413,
             "M_used": 2,
             "Q_trace": 1.99203218761481,
             "S_IS_active": 0.3967137239198229,
             "S_MB_active": 0.1740827265082788,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.03595671143692278,
+            "directed_group_counts": [
+              [
+                5982,
+                0
+              ],
+              [
+                4,
+                260
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.09029384313634432,
             "gap_pct_of_S_MB_active": 51.86835302240642,
             "group_sizes": [
@@ -927,18 +1110,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.99450908734512,
-            "n_eff_bracket_demo": 781,
+            "min_directed_entry_count": 0,
+            "min_directed_exit_count": 0,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.6628307717583813,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.01145819602456799,
+            "total_off_diag_exchanges": 4,
             "vamp2_hard": 1.9841278612638256,
             "vamp2_opt": 1.9890483248120234
           },
           "best_gap_M": 2,
           "best_gap_ratio": 13.545383036208438,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 1.8060313570301536,
+          "directed_group_counts": [
+            [
+              5982,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              104,
+              8,
+              5
+            ],
+            [
+              0,
+              7,
+              77,
+              4
+            ],
+            [
+              4,
+              5,
+              1,
+              49
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             1.0000000000000004,
             0.9945090873451206,
@@ -966,29 +1180,20 @@
           "kyfan_opt": 3.7914634212934386,
           "lag_samples": 4,
           "lag_time": 0.48,
-          "n_eff_bracket_demo": 781,
+          "min_directed_entry_count": 4,
+          "min_directed_exit_count": 0,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 0.03784069282759225,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.42676592847097583,
+          "total_off_diag_exchanges": 34,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.3020787691049893,
           "vamp2_opt": 3.6050446091105908
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.21756298336069163,
-          "H1_pcr_cond_hi_Mres_obs": 0.21756298336069163,
-          "H1_uncond_lo_plugin_full": 0.21756298336069163,
           "H2_MB_active": 0.0844221780063064,
-          "H2_cp_bracket_full": [
-            0.055114928660687644,
-            0.12628095045872006
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.0003857126455674612,
-            0.16949619070130995
-          ],
           "H_IS_given_MB_active": 0.17755204301183197,
           "M_used": 4,
           "Q_trace": 3.431281041776204,
@@ -996,24 +1201,26 @@
           "S_MB_active": 0.21756298336069163,
           "active_K": 21,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.17316334434658845,
-            "H1_pcr_cond_hi_Mres_obs": 0.17316334434658845,
-            "H1_uncond_lo_plugin_full": 0.17316334434658845,
             "H2_MB_active": 0.08320405403025813,
-            "H2_cp_bracket_full": [
-              0.05290512861149412,
-              0.12290784468926369
-            ],
-            "H2_hoeffding_bracket_full": [
-              -0.0,
-              0.168169971876376
-            ],
             "H_IS_given_MB_active": 0.22195168202593513,
             "M_used": 2,
             "Q_trace": 1.9839467119306637,
             "S_IS_active": 0.3951150263725235,
             "S_MB_active": 0.17316334434658845,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.05198452067837277,
+            "directed_group_counts": [
+              [
+                5978,
+                0
+              ],
+              [
+                8,
+                256
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.08995929031633032,
             "gap_pct_of_S_MB_active": 51.95053875621376,
             "group_sizes": [
@@ -1026,18 +1233,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9907038150301999,
-            "n_eff_bracket_demo": 390,
+            "min_directed_entry_count": 0,
+            "min_directed_exit_count": 0,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0,
             "pcr3107_strict_min_s": 0.4660154715515681,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.022441809756114095,
+            "total_off_diag_exchanges": 8,
             "vamp2_hard": 1.9681511319191642,
             "vamp2_opt": 1.9814940491153925
           },
           "best_gap_M": 2,
           "best_gap_ratio": 14.982400741443392,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 1.5154629823696766,
+          "directed_group_counts": [
+            [
+              5978,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              80,
+              9,
+              1
+            ],
+            [
+              0,
+              8,
+              92,
+              15
+            ],
+            [
+              8,
+              2,
+              7,
+              42
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             1.0000000000000002,
             0.9907038150301992,
@@ -1065,29 +1303,20 @@
           "kyfan_opt": 3.6286127696482184,
           "lag_samples": 8,
           "lag_time": 0.96,
-          "n_eff_bracket_demo": 390,
+          "min_directed_entry_count": 8,
+          "min_directed_exit_count": 0,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 0.0028442719651904126,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.3627726478418417,
+          "total_off_diag_exchanges": 50,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.0374935709875674,
           "vamp2_opt": 3.326355777595096
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.21515764536717316,
-          "H1_pcr_cond_hi_Mres_obs": 0.21515764536717316,
-          "H1_uncond_lo_plugin_full": 0.21515764536717316,
           "H2_MB_active": 0.08321646556750126,
-          "H2_cp_bracket_full": [
-            0.04429320289826638,
-            0.1474375936213963
-          ],
-          "H2_hoeffding_bracket_full": [
-            -0.0,
-            0.20560806790652902
-          ],
           "H_IS_given_MB_active": 0.17711419236878126,
           "M_used": 4,
           "Q_trace": 3.150397771110934,
@@ -1095,24 +1324,26 @@
           "S_MB_active": 0.21515764536717316,
           "active_K": 21,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.15951230424469093,
-            "H1_pcr_cond_hi_Mres_obs": 0.15951230424469093,
-            "H1_uncond_lo_plugin_full": 0.15951230424469093,
             "H2_MB_active": 0.07467772862347473,
-            "H2_cp_bracket_full": [
-              0.036517863945594364,
-              0.13298124708949685
-            ],
-            "H2_hoeffding_bracket_full": [
-              -0.0,
-              0.1959629615115477
-            ],
             "H_IS_given_MB_active": 0.23275953349126344,
             "M_used": 2,
             "Q_trace": 1.9464981873550402,
             "S_IS_active": 0.3922718377359545,
             "S_MB_active": 0.15951230424469093,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.16386882228714703,
+            "directed_group_counts": [
+              [
+                5989,
+                4
+              ],
+              [
+                20,
+                221
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.0848345756212162,
             "gap_pct_of_S_MB_active": 53.18371897573523,
             "group_sizes": [
@@ -1125,18 +1356,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9846115924752128,
-            "n_eff_bracket_demo": 195,
+            "min_directed_entry_count": 4,
+            "min_directed_exit_count": 4,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0,
             "pcr3107_strict_min_s": 0.06864707850142106,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.03771283648560153,
+            "total_off_diag_exchanges": 24,
             "vamp2_hard": 1.895858818666377,
             "vamp2_opt": 1.9694599880365744
           },
           "best_gap_M": 2,
           "best_gap_ratio": 16.11428961083055,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 1.320241076085097,
+          "directed_group_counts": [
+            [
+              5970,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              70,
+              17,
+              1
+            ],
+            [
+              0,
+              12,
+              83,
+              22
+            ],
+            [
+              16,
+              6,
+              2,
+              35
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             1.0000000000000002,
             0.984611592475213,
@@ -1164,29 +1426,20 @@
           "kyfan_opt": 3.3850642687364303,
           "lag_samples": 16,
           "lag_time": 1.92,
-          "n_eff_bracket_demo": 195,
+          "min_directed_entry_count": 16,
+          "min_directed_exit_count": 0,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 0.8545454545454545,
           "pcr3107_strict_min_s": 6.682728256782701e-05,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.3976830865167119,
+          "total_off_diag_exchanges": 76,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 2.6562982296468896,
           "vamp2_opt": 2.955460401459437
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.2148390950061456,
-          "H1_pcr_cond_hi_Mres_obs": 0.2148390950061456,
-          "H1_uncond_lo_plugin_full": 0.2148390950061456,
           "H2_MB_active": 0.08372736528093469,
-          "H2_cp_bracket_full": [
-            0.030374892283022717,
-            0.18313037794209452
-          ],
-          "H2_hoeffding_bracket_full": [
-            -0.0,
-            0.2621576887692586
-          ],
           "H_IS_given_MB_active": 0.17066196683982365,
           "M_used": 4,
           "Q_trace": 2.4314445065734986,
@@ -1194,24 +1447,26 @@
           "S_MB_active": 0.2148390950061456,
           "active_K": 21,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.1508439913723731,
-            "H1_pcr_cond_hi_Mres_obs": 0.1508439913723731,
-            "H1_uncond_lo_plugin_full": 0.1508439913723731,
             "H2_MB_active": 0.06941683077071158,
-            "H2_cp_bracket_full": [
-              0.023928764274937214,
-              0.16725029968522961
-            ],
-            "H2_hoeffding_bracket_full": [
-              -0.0,
-              0.2450754917377187
-            ],
             "H_IS_given_MB_active": 0.2346570704735962,
             "M_used": 2,
             "Q_trace": 1.9232601478519507,
             "S_IS_active": 0.3855010618459693,
             "S_MB_active": 0.1508439913723731,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.09589122810191367,
+            "directed_group_counts": [
+              [
+                5986,
+                0
+              ],
+              [
+                32,
+                200
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.08142716060166151,
             "gap_pct_of_S_MB_active": 53.981043501196304,
             "group_sizes": [
@@ -1224,18 +1479,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.964814930144371,
-            "n_eff_bracket_demo": 97,
+            "min_directed_entry_count": 0,
+            "min_directed_exit_count": 0,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.20012775157168156,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.04633828403951101,
+            "total_off_diag_exchanges": 32,
             "vamp2_hard": 1.8524093006116056,
             "vamp2_opt": 1.9308678494294873
           },
           "best_gap_M": 2,
           "best_gap_ratio": 13.316397956146393,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 33.135777817832576,
+          "directed_group_counts": [
+            [
+              5938,
+              0,
+              0,
+              7
+            ],
+            [
+              0,
+              79,
+              18,
+              15
+            ],
+            [
+              0,
+              13,
+              13,
+              31
+            ],
+            [
+              39,
+              20,
+              1,
+              44
+            ]
+          ],
+          "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
           "evals_top6": [
             0.9999999999999993,
             0.9648149301443716,
@@ -1263,12 +1549,14 @@
           "kyfan_opt": 2.8075355480019346,
           "lag_samples": 32,
           "lag_time": 3.84,
-          "n_eff_bracket_demo": 97,
+          "min_directed_entry_count": 19,
+          "min_directed_exit_count": 7,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 0.0,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.8308457497890452,
+          "total_off_diag_exchanges": 144,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 2.0339216747170816,
           "vamp2_opt": 2.4085323366301776
@@ -1320,18 +1608,7 @@
       },
       "lag_scan": [
         {
-          "H1_ht_cond_hi_Mres_obs": 0.9581303946478792,
-          "H1_pcr_cond_hi_Mres_obs": 0.9581303946478792,
-          "H1_uncond_lo_plugin_full": 0.9581303946478792,
           "H2_MB_active": 0.8525866312504142,
-          "H2_cp_bracket_full": [
-            0.7876772805813844,
-            0.920769100778841
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.7653607436469991,
-            0.9445405419820948
-          ],
           "H_IS_given_MB_active": 0.9529960845938256,
           "M_used": 4,
           "Q_trace": 3.9111077519537294,
@@ -1339,24 +1616,26 @@
           "S_MB_active": 0.9581303946478792,
           "active_K": 45,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.6896942801853473,
-            "H1_pcr_cond_hi_Mres_obs": 0.6896942801853473,
-            "H1_uncond_lo_plugin_full": 0.6896942801853473,
             "H2_MB_active": 0.6862730131457765,
-            "H2_cp_bracket_full": [
-              0.6313957454480852,
-              0.7453974936685175
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.6119281368266933,
-              0.7635775365074556
-            ],
             "H_IS_given_MB_active": 1.2214321990563577,
             "M_used": 2,
             "Q_trace": 1.995488161103066,
             "S_IS_active": 1.911126479241705,
             "S_MB_active": 0.6896942801853473,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.08305617269593857,
+            "directed_group_counts": [
+              [
+                3377,
+                7
+              ],
+              [
+                7,
+                2858
+              ]
+            ],
+            "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
             "gap_H1_minus_H2_MB_active": 0.0034212670395707967,
             "gap_pct_of_S_MB_active": 0.4960555912760899,
             "group_sizes": [
@@ -1369,18 +1648,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9971190593822032,
-            "n_eff_bracket_demo": 1562,
+            "min_directed_entry_count": 7,
+            "min_directed_exit_count": 7,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.3598808518661649,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.009856708400674985,
+            "total_off_diag_exchanges": 14,
             "vamp2_hard": 1.9909966788963638,
             "vamp2_opt": 1.9942464185832498
           },
           "best_gap_M": 2,
           "best_gap_ratio": 7.815859873978352,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 4.4527570403222105,
+          "directed_group_counts": [
+            [
+              3377,
+              7,
+              0,
+              0
+            ],
+            [
+              7,
+              2153,
+              21,
+              1
+            ],
+            [
+              0,
+              21,
+              638,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              23
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             0.9999999999999993,
             0.997119059382202,
@@ -1408,29 +1718,20 @@
           "kyfan_opt": 3.9398180125405533,
           "lag_samples": 1,
           "lag_time": 0.12,
-          "n_eff_bracket_demo": 1562,
+          "min_directed_entry_count": 1,
+          "min_directed_exit_count": 1,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.30005294053955134,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.46916598428777134,
+          "total_off_diag_exchanges": 58,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.8258128461878487,
           "vamp2_opt": 3.881361269412411
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.9588789985511549,
-          "H1_pcr_cond_hi_Mres_obs": 0.9588789985511549,
-          "H1_uncond_lo_plugin_full": 0.9588789985511549,
           "H2_MB_active": 0.8532586104028997,
-          "H2_cp_bracket_full": [
-            0.7890941811523136,
-            0.9223606099135873
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.7659765751293712,
-            0.9452772661777233
-          ],
           "H_IS_given_MB_active": 0.9521296140368364,
           "M_used": 4,
           "Q_trace": 3.848118329994791,
@@ -1438,24 +1739,26 @@
           "S_MB_active": 0.9588789985511549,
           "active_K": 45,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.6896798350278724,
-            "H1_pcr_cond_hi_Mres_obs": 0.6896798350278724,
-            "H1_uncond_lo_plugin_full": 0.6896798350278724,
             "H2_MB_active": 0.6862443873884577,
-            "H2_cp_bracket_full": [
-              0.6313957454480852,
-              0.7453974936685175
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.6119015620354918,
-              0.763546610104269
-            ],
             "H_IS_given_MB_active": 1.2213287775601187,
             "M_used": 2,
             "Q_trace": 1.9909746160043316,
             "S_IS_active": 1.911008612587991,
             "S_MB_active": 0.6896798350278724,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.11863736649627164,
+            "directed_group_counts": [
+              [
+                3370,
+                14
+              ],
+              [
+                14,
+                2850
+              ]
+            ],
+            "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
             "gap_H1_minus_H2_MB_active": 0.0034354476394147238,
             "gap_pct_of_S_MB_active": 0.4981220944753133,
             "group_sizes": [
@@ -1468,18 +1771,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9944528067367984,
-            "n_eff_bracket_demo": 1562,
+            "min_directed_entry_count": 14,
+            "min_directed_exit_count": 14,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.35454955739110194,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.015158695096951003,
+            "total_off_diag_exchanges": 28,
             "vamp2_hard": 1.9820306895649327,
             "vamp2_opt": 1.988936384826696
           },
           "best_gap_M": 2,
           "best_gap_ratio": 6.285165592954941,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 6.523708852147386,
+          "directed_group_counts": [
+            [
+              3370,
+              14,
+              0,
+              0
+            ],
+            [
+              14,
+              2132,
+              29,
+              2
+            ],
+            [
+              0,
+              29,
+              634,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              22
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             1.0000000000000002,
             0.9944528067367993,
@@ -1507,29 +1841,20 @@
           "kyfan_opt": 3.8971244739312705,
           "lag_samples": 2,
           "lag_time": 0.24,
-          "n_eff_bracket_demo": 1562,
+          "min_directed_entry_count": 2,
+          "min_directed_exit_count": 2,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.1759353665101589,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.9517112644122991,
+          "total_off_diag_exchanges": 90,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.7069104036822087,
           "vamp2_opt": 3.79939695382732
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 1.050410155738933,
-          "H1_pcr_cond_hi_Mres_obs": 1.050410155738933,
-          "H1_uncond_lo_plugin_full": 1.050410155738933,
           "H2_MB_active": 0.9314635288125019,
-          "H2_cp_bracket_full": [
-            0.8331782944330302,
-            1.0353168630770573
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.7990677101845415,
-            1.0758413813916239
-          ],
           "H_IS_given_MB_active": 0.8603606267333767,
           "M_used": 4,
           "Q_trace": 3.748408027599417,
@@ -1537,24 +1862,26 @@
           "S_MB_active": 1.050410155738933,
           "active_K": 45,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.68959698706068,
-            "H1_pcr_cond_hi_Mres_obs": 0.68959698706068,
-            "H1_uncond_lo_plugin_full": 0.68959698706068,
             "H2_MB_active": 0.6860802299520833,
-            "H2_cp_bracket_full": [
-              0.6090304077734053,
-              0.7710554585869167
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.5810382343905071,
-              0.7972196090136212
-            ],
             "H_IS_given_MB_active": 1.22117379541163,
             "M_used": 2,
             "Q_trace": 1.9825854299274264,
             "S_IS_active": 1.9107707824723104,
             "S_MB_active": 0.68959698706068,
+            "bidirectional_equilibration_sufficient": true,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.13915446595095415,
+            "directed_group_counts": [
+              [
+                3359,
+                27
+              ],
+              [
+                27,
+                2833
+              ]
+            ],
+            "equilibrium_status": "adequately_exchanged_exploratory",
             "gap_H1_minus_H2_MB_active": 0.0035167571085966687,
             "gap_pct_of_S_MB_active": 0.509972806520864,
             "group_sizes": [
@@ -1567,18 +1894,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9889258044116491,
-            "n_eff_bracket_demo": 781,
+            "min_directed_entry_count": 27,
+            "min_directed_exit_count": 27,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.2036399151597492,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.01939941502149556,
+            "total_off_diag_exchanges": 54,
             "vamp2_hard": 1.9654741271056655,
             "vamp2_opt": 1.9779742466312273
           },
           "best_gap_M": 2,
           "best_gap_ratio": 5.114391092198354,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 2.0257330224424055,
+          "directed_group_counts": [
+            [
+              3359,
+              18,
+              9,
+              0
+            ],
+            [
+              12,
+              1272,
+              105,
+              0
+            ],
+            [
+              15,
+              99,
+              1285,
+              5
+            ],
+            [
+              0,
+              0,
+              5,
+              62
+            ]
+          ],
+          "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
           "evals_top6": [
             1.0,
             0.9889258044116496,
@@ -1606,29 +1964,20 @@
           "kyfan_opt": 3.8384565931975994,
           "lag_samples": 4,
           "lag_time": 0.48,
-          "n_eff_bracket_demo": 781,
+          "min_directed_entry_count": 5,
+          "min_directed_exit_count": 5,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.05641074106933938,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.354018508957893,
+          "total_off_diag_exchanges": 268,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.5280856497633195,
           "vamp2_opt": 3.68904800075706
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 1.0401154875100336,
-          "H1_pcr_cond_hi_Mres_obs": 1.0401154875100336,
-          "H1_uncond_lo_plugin_full": 1.0401154875100336,
           "H2_MB_active": 0.9196178850308532,
-          "H2_cp_bracket_full": [
-            0.7871114069931666,
-            1.0734519588360878
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.7355484680915149,
-            1.1278820622452073
-          ],
           "H_IS_given_MB_active": 0.8701710749565605,
           "M_used": 4,
           "Q_trace": 3.503209282431346,
@@ -1636,24 +1985,26 @@
           "S_MB_active": 1.0401154875100336,
           "active_K": 45,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.6895107714271589,
-            "H1_pcr_cond_hi_Mres_obs": 0.6895107714271589,
-            "H1_uncond_lo_plugin_full": 0.6895107714271589,
             "H2_MB_active": 0.6859094379902282,
-            "H2_cp_bracket_full": [
-              0.5789906405321731,
-              0.810266349250015
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.5375064345189761,
-              0.8470473708744858
-            ],
             "H_IS_given_MB_active": 1.2207757910394352,
             "M_used": 2,
             "Q_trace": 1.9677245386061992,
             "S_IS_active": 1.9102865624665946,
             "S_MB_active": 0.6895107714271589,
+            "bidirectional_equilibration_sufficient": true,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.1071364158200452,
+            "directed_group_counts": [
+              [
+                3337,
+                50
+              ],
+              [
+                50,
+                2805
+              ]
+            ],
+            "equilibrium_status": "adequately_exchanged_exploratory",
             "gap_H1_minus_H2_MB_active": 0.003601333436930698,
             "gap_pct_of_S_MB_active": 0.5223027088433454,
             "group_sizes": [
@@ -1666,18 +2017,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9770552948425766,
-            "n_eff_bracket_demo": 390,
+            "min_directed_entry_count": 50,
+            "min_directed_exit_count": 50,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.3480071672789185,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.022885550055879667,
+            "total_off_diag_exchanges": 100,
             "vamp2_hard": 1.9364907826205813,
             "vamp2_opt": 1.9546370491799143
           },
           "best_gap_M": 2,
           "best_gap_ratio": 4.795746927729594,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 1.9635000682593435,
+          "directed_group_counts": [
+            [
+              3337,
+              29,
+              21,
+              0
+            ],
+            [
+              24,
+              883,
+              195,
+              0
+            ],
+            [
+              26,
+              190,
+              1460,
+              10
+            ],
+            [
+              0,
+              0,
+              10,
+              57
+            ]
+          ],
+          "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
           "evals_top6": [
             0.9999999999999983,
             0.9770552948425785,
@@ -1705,29 +2087,20 @@
           "kyfan_opt": 3.6832825695146116,
           "lag_samples": 8,
           "lag_time": 0.96,
-          "n_eff_bracket_demo": 390,
+          "min_directed_entry_count": 10,
+          "min_directed_exit_count": 10,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 0.012684762372401624,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.4193487031068637,
+          "total_off_diag_exchanges": 505,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.128603834169991,
           "vamp2_opt": 3.412958556762914
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 1.0240399217555995,
-          "H1_pcr_cond_hi_Mres_obs": 1.0240399217555995,
-          "H1_uncond_lo_plugin_full": 1.0240399217555995,
           "H2_MB_active": 0.9026413576089549,
-          "H2_cp_bracket_full": [
-            0.7170432665354325,
-            1.1200606385652492
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.6486844902639907,
-            1.205649734416698
-          ],
           "H_IS_given_MB_active": 0.8862332259457232,
           "M_used": 4,
           "Q_trace": 3.23919494248183,
@@ -1735,24 +2108,26 @@
           "S_MB_active": 1.0240399217555995,
           "active_K": 45,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.6896103721696225,
-            "H1_pcr_cond_hi_Mres_obs": 0.6896103721696225,
-            "H1_uncond_lo_plugin_full": 0.6896103721696225,
             "H2_MB_active": 0.6861067491652127,
-            "H2_cp_bracket_full": [
-              0.5358668196052119,
-              0.8666434794100932
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.476797147701703,
-              0.9224778365934202
-            ],
             "H_IS_given_MB_active": 1.2206627755317006,
             "M_used": 2,
             "Q_trace": 1.9379640086679388,
             "S_IS_active": 1.9102731477013226,
             "S_MB_active": 0.6896103721696225,
+            "bidirectional_equilibration_sufficient": true,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.0770368765103109,
+            "directed_group_counts": [
+              [
+                3283,
+                96
+              ],
+              [
+                96,
+                2759
+              ]
+            ],
+            "equilibrium_status": "adequately_exchanged_exploratory",
             "gap_H1_minus_H2_MB_active": 0.0035036230044097616,
             "gap_pct_of_S_MB_active": 0.5080583392890123,
             "group_sizes": [
@@ -1765,18 +2140,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.950291615436851,
-            "n_eff_bracket_demo": 195,
+            "min_directed_entry_count": 96,
+            "min_directed_exit_count": 96,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.2906627140018747,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.02337509649358671,
+            "total_off_diag_exchanges": 192,
             "vamp2_hard": 1.8797764815564293,
             "vamp2_opt": 1.9030541543695798
           },
           "best_gap_M": 2,
           "best_gap_ratio": 4.219218517943541,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 1.172801716575363,
+          "directed_group_counts": [
+            [
+              3282,
+              48,
+              48,
+              0
+            ],
+            [
+              46,
+              639,
+              233,
+              0
+            ],
+            [
+              50,
+              231,
+              1572,
+              18
+            ],
+            [
+              0,
+              0,
+              18,
+              49
+            ]
+          ],
+          "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
           "evals_top6": [
             0.9999999999999998,
             0.9502916154368529,
@@ -1804,29 +2210,20 @@
           "kyfan_opt": 3.4064852289649967,
           "lag_samples": 16,
           "lag_time": 1.92,
-          "n_eff_bracket_demo": 195,
+          "min_directed_entry_count": 18,
+          "min_directed_exit_count": 18,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 0.0005932707420402758,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.4148234973959817,
+          "total_off_diag_exchanges": 692,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 2.7393087704643935,
           "vamp2_opt": 2.9710349528645845
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 1.0250954841359188,
-          "H1_pcr_cond_hi_Mres_obs": 1.0250954841359188,
-          "H1_uncond_lo_plugin_full": 1.0250954841359188,
           "H2_MB_active": 0.9043683277414497,
-          "H2_cp_bracket_full": [
-            0.6486454256087536,
-            1.2342247741033374
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.5487394570003165,
-            1.3684338750638092
-          ],
           "H_IS_given_MB_active": 0.8871905235943143,
           "M_used": 4,
           "Q_trace": 2.7384639231067553,
@@ -1834,24 +2231,26 @@
           "S_MB_active": 1.0250954841359188,
           "active_K": 45,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.6898061523508008,
-            "H1_pcr_cond_hi_Mres_obs": 0.6898061523508008,
-            "H1_uncond_lo_plugin_full": 0.6898061523508008,
             "H2_MB_active": 0.6864947457032317,
-            "H2_cp_bracket_full": [
-              0.4717606359043213,
-              0.9468773741049432
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.39124074424838406,
-              1.0411596477441551
-            ],
             "H_IS_given_MB_active": 1.2224798553794327,
             "M_used": 2,
             "Q_trace": 1.88601953993,
             "S_IS_active": 1.9122860077302342,
             "S_MB_active": 0.6898061523508008,
+            "bidirectional_equilibration_sufficient": true,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.04722258422435193,
+            "directed_group_counts": [
+              [
+                3187,
+                176
+              ],
+              [
+                176,
+                2679
+              ]
+            ],
+            "equilibrium_status": "adequately_exchanged_exploratory",
             "gap_H1_minus_H2_MB_active": 0.003311406647569126,
             "gap_pct_of_S_MB_active": 0.48004887116244666,
             "group_sizes": [
@@ -1864,18 +2263,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.8993983864596413,
-            "n_eff_bracket_demo": 97,
+            "min_directed_entry_count": 176,
+            "min_directed_exit_count": 176,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0,
             "pcr3107_strict_min_s": 0.19049989101249523,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.022223407532211414,
+            "total_off_diag_exchanges": 352,
             "vamp2_hard": 1.7850306251377686,
             "vamp2_opt": 1.8089174575662064
           },
           "best_gap_M": 2,
           "best_gap_ratio": 3.8162031223962307,
+          "bidirectional_equilibration_sufficient": true,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 5.338938139324566,
+          "directed_group_counts": [
+            [
+              3186,
+              98,
+              78,
+              0
+            ],
+            [
+              78,
+              478,
+              362,
+              0
+            ],
+            [
+              98,
+              342,
+              1399,
+              32
+            ],
+            [
+              0,
+              0,
+              32,
+              35
+            ]
+          ],
+          "equilibrium_status": "adequately_exchanged_exploratory",
           "evals_top6": [
             1.000000000000001,
             0.8993983864596401,
@@ -1903,12 +2333,14 @@
           "kyfan_opt": 2.9408003059625893,
           "lag_samples": 32,
           "lag_time": 3.84,
-          "n_eff_bracket_demo": 97,
+          "min_directed_entry_count": 32,
+          "min_directed_exit_count": 32,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 1.8475700709313847e-06,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.4105600842757898,
+          "total_off_diag_exchanges": 1120,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 2.1692490392250128,
           "vamp2_opt": 2.369372212128752
@@ -1960,18 +2392,7 @@
       },
       "lag_scan": [
         {
-          "H1_ht_cond_hi_Mres_obs": 0.8102665312658154,
-          "H1_pcr_cond_hi_Mres_obs": 0.8102665312658154,
-          "H1_uncond_lo_plugin_full": 0.8102665312658154,
           "H2_MB_active": 0.6290467611255396,
-          "H2_cp_bracket_full": [
-            0.5766014893243546,
-            0.6839386318032393
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.5586949104221662,
-            0.7018910401163249
-          ],
           "H_IS_given_MB_active": 0.7390076382982178,
           "M_used": 4,
           "Q_trace": 3.9013395611466146,
@@ -1979,24 +2400,26 @@
           "S_MB_active": 0.8102665312658154,
           "active_K": 36,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.6241034041965611,
-            "H1_pcr_cond_hi_Mres_obs": 0.6241034041965611,
-            "H1_uncond_lo_plugin_full": 0.6241034041965611,
             "H2_MB_active": 0.5666211451543922,
-            "H2_cp_bracket_full": [
-              0.5184210512819929,
-              0.6186532794474314
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.5003889455853211,
-              0.6349029952871291
-            ],
             "H_IS_given_MB_active": 0.9251707653674722,
             "M_used": 2,
             "Q_trace": 1.991861107795832,
             "S_IS_active": 1.5492741695640333,
             "S_MB_active": 0.6241034041965611,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.10439343411719709,
+            "directed_group_counts": [
+              [
+                4261,
+                11
+              ],
+              [
+                11,
+                1966
+              ]
+            ],
+            "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
             "gap_H1_minus_H2_MB_active": 0.05748225904216886,
             "gap_pct_of_S_MB_active": 9.210374219344082,
             "group_sizes": [
@@ -2009,18 +2432,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9945627885561037,
-            "n_eff_bracket_demo": 1562,
+            "min_directed_entry_count": 11,
+            "min_directed_exit_count": 11,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.5047974526810572,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.028188437062791283,
+            "total_off_diag_exchanges": 22,
             "vamp2_hard": 1.9837884571579742,
             "vamp2_opt": 1.9891551403804932
           },
           "best_gap_M": 2,
           "best_gap_ratio": 5.759755269881346,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 0.806061084330763,
+          "directed_group_counts": [
+            [
+              4261,
+              0,
+              11,
+              0
+            ],
+            [
+              0,
+              363,
+              13,
+              0
+            ],
+            [
+              11,
+              12,
+              1532,
+              2
+            ],
+            [
+              0,
+              1,
+              1,
+              42
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             1.0000000000000007,
             0.9945627885561037,
@@ -2048,29 +2502,20 @@
           "kyfan_opt": 3.9268836359621555,
           "lag_samples": 1,
           "lag_time": 0.09599999999999999,
-          "n_eff_bracket_demo": 1562,
+          "min_directed_entry_count": 2,
+          "min_directed_exit_count": 2,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 0.3209622023668629,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.2772101244484859,
+          "total_off_diag_exchanges": 51,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.8068711585759116,
           "vamp2_opt": 3.8560997957495315
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.7982336084641454,
-          "H1_pcr_cond_hi_Mres_obs": 0.7982336084641454,
-          "H1_uncond_lo_plugin_full": 0.7982336084641454,
           "H2_MB_active": 0.6270832210261003,
-          "H2_cp_bracket_full": [
-            0.5754696493554015,
-            0.6826689605350567
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.5568646398265638,
-            0.6997792855207163
-          ],
           "H_IS_given_MB_active": 0.7512235458630084,
           "M_used": 4,
           "Q_trace": 3.789562110209184,
@@ -2078,24 +2523,26 @@
           "S_MB_active": 0.7982336084641454,
           "active_K": 36,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.6241424130028425,
-            "H1_pcr_cond_hi_Mres_obs": 0.6241424130028425,
-            "H1_uncond_lo_plugin_full": 0.6241424130028425,
             "H2_MB_active": 0.5666866829863481,
-            "H2_cp_bracket_full": [
-              0.5184210512819929,
-              0.6186532794474314
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.500450283199528,
-              0.6349731646457515
-            ],
             "H_IS_given_MB_active": 0.9253147413243115,
             "M_used": 2,
             "Q_trace": 1.9874207803223374,
             "S_IS_active": 1.5494571543271538,
             "S_MB_active": 0.6241424130028425,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.08000443853336396,
+            "directed_group_counts": [
+              [
+                4254,
+                17
+              ],
+              [
+                17,
+                1960
+              ]
+            ],
+            "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
             "gap_H1_minus_H2_MB_active": 0.0574557300164944,
             "gap_pct_of_S_MB_active": 9.20554809599724,
             "group_sizes": [
@@ -2108,18 +2555,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9906563715274972,
-            "n_eff_bracket_demo": 1562,
+            "min_directed_entry_count": 17,
+            "min_directed_exit_count": 17,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.4667867472452823,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.022719289214985006,
+            "total_off_diag_exchanges": 34,
             "vamp2_hard": 1.9749997974123734,
             "vamp2_opt": 1.9814000464480264
           },
           "best_gap_M": 2,
           "best_gap_ratio": 5.328366261360317,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 2.0497006325600675,
+          "directed_group_counts": [
+            [
+              4254,
+              0,
+              17,
+              0
+            ],
+            [
+              0,
+              359,
+              29,
+              1
+            ],
+            [
+              17,
+              28,
+              1522,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              18
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             1.0000000000000004,
             0.9906563715274979,
@@ -2147,29 +2625,20 @@
           "kyfan_opt": 3.879216308757281,
           "lag_samples": 2,
           "lag_time": 0.19199999999999998,
-          "n_eff_bracket_demo": 1562,
+          "min_directed_entry_count": 2,
+          "min_directed_exit_count": 2,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.045095840241193175,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.3229684345417767,
+          "total_off_diag_exchanges": 95,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.599292311353449,
           "vamp2_opt": 3.7647997836392304
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.8366704587009031,
-          "H1_pcr_cond_hi_Mres_obs": 0.8366704587009031,
-          "H1_uncond_lo_plugin_full": 0.8366704587009031,
           "H2_MB_active": 0.645790790301042,
-          "H2_cp_bracket_full": [
-            0.5723074433814559,
-            0.7278281282419993
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.5446941064456597,
-            0.7522989975406967
-          ],
           "H_IS_given_MB_active": 0.7131528024237006,
           "M_used": 4,
           "Q_trace": 3.515741655440925,
@@ -2177,24 +2646,26 @@
           "S_MB_active": 0.8366704587009031,
           "active_K": 36,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.6242204324991159,
-            "H1_pcr_cond_hi_Mres_obs": 0.6242204324991159,
-            "H1_uncond_lo_plugin_full": 0.6242204324991159,
             "H2_MB_active": 0.5668177802285828,
-            "H2_cp_bracket_full": [
-              0.498849452628641,
-              0.6413154906989279
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.47304937699470395,
-              0.6648280709349007
-            ],
             "H_IS_given_MB_active": 0.9256028286254881,
             "M_used": 2,
             "Q_trace": 1.9814984052371774,
             "S_IS_active": 1.549823261124604,
             "S_MB_active": 0.6242204324991159,
+            "bidirectional_equilibration_sufficient": true,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.03423082162852891,
+            "directed_group_counts": [
+              [
+                4244,
+                25
+              ],
+              [
+                25,
+                1952
+              ]
+            ],
+            "equilibrium_status": "adequately_exchanged_exploratory",
             "gap_H1_minus_H2_MB_active": 0.057402652270533094,
             "gap_pct_of_S_MB_active": 9.195894476045432,
             "group_sizes": [
@@ -2207,18 +2678,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9846082191514784,
-            "n_eff_bracket_demo": 781,
+            "min_directed_entry_count": 25,
+            "min_directed_exit_count": 25,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.5283249150510061,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.014971495110909339,
+            "total_off_diag_exchanges": 50,
             "vamp2_hard": 1.963339119483122,
             "vamp2_opt": 1.9694533452206455
           },
           "best_gap_M": 2,
           "best_gap_ratio": 6.902394154609885,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 5.070060854728804,
+          "directed_group_counts": [
+            [
+              4244,
+              4,
+              21,
+              0
+            ],
+            [
+              5,
+              477,
+              82,
+              4
+            ],
+            [
+              20,
+              83,
+              1274,
+              3
+            ],
+            [
+              0,
+              4,
+              3,
+              22
+            ]
+          ],
+          "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
           "evals_top6": [
             1.0000000000000002,
             0.9846082191514789,
@@ -2246,29 +2748,20 @@
           "kyfan_opt": 3.7420317725440504,
           "lag_samples": 4,
           "lag_time": 0.38399999999999995,
-          "n_eff_bracket_demo": 781,
+          "min_directed_entry_count": 7,
+          "min_directed_exit_count": 7,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.012729016306882175,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.5327234016673487,
+          "total_off_diag_exchanges": 229,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.1412675133350803,
           "vamp2_opt": 3.514175007963246
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.8698856483587826,
-          "H1_pcr_cond_hi_Mres_obs": 0.8698856483587826,
-          "H1_uncond_lo_plugin_full": 0.8698856483587826,
           "H2_MB_active": 0.6534825144779152,
-          "H2_cp_bracket_full": [
-            0.5478492186043875,
-            0.770976475476799
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.5094896929507731,
-            0.809057141400135
-          ],
           "H_IS_given_MB_active": 0.6794350429575573,
           "M_used": 4,
           "Q_trace": 3.260164529802404,
@@ -2276,24 +2769,26 @@
           "S_MB_active": 0.8698856483587826,
           "active_K": 36,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.6243764789038169,
-            "H1_pcr_cond_hi_Mres_obs": 0.6243764789038169,
-            "H1_uncond_lo_plugin_full": 0.6243764789038169,
             "H2_MB_active": 0.5670800608533831,
-            "H2_cp_bracket_full": [
-              0.47249715792450997,
-              0.675851120394324
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.4342499359921725,
-              0.7088174255085257
-            ],
             "H_IS_given_MB_active": 0.9249442124125231,
             "M_used": 2,
             "Q_trace": 1.971128944170979,
             "S_IS_active": 1.5493206913163395,
             "S_MB_active": 0.6243764789038169,
+            "bidirectional_equilibration_sufficient": true,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.015184505988966517,
+            "directed_group_counts": [
+              [
+                4226,
+                39
+              ],
+              [
+                39,
+                1938
+              ]
+            ],
+            "equilibrium_status": "adequately_exchanged_exploratory",
             "gap_H1_minus_H2_MB_active": 0.05729641805043373,
             "gap_pct_of_S_MB_active": 9.176581755774317,
             "group_sizes": [
@@ -2306,18 +2801,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9735932324978762,
-            "n_eff_bracket_demo": 390,
+            "min_directed_entry_count": 39,
+            "min_directed_exit_count": 39,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0,
             "pcr3107_strict_min_s": 0.5728648443767305,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.0072383466792637075,
+            "total_off_diag_exchanges": 78,
             "vamp2_hard": 1.9430914262066405,
             "vamp2_opt": 1.9478837823656634
           },
           "best_gap_M": 2,
           "best_gap_ratio": 7.14576020415978,
+          "bidirectional_equilibration_sufficient": true,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 5.804499930553582,
+          "directed_group_counts": [
+            [
+              4226,
+              8,
+              30,
+              1
+            ],
+            [
+              7,
+              413,
+              91,
+              29
+            ],
+            [
+              30,
+              94,
+              1198,
+              11
+            ],
+            [
+              2,
+              25,
+              14,
+              63
+            ]
+          ],
+          "equilibrium_status": "adequately_exchanged_exploratory",
           "evals_top6": [
             1.0000000000000009,
             0.9735932324978753,
@@ -2345,29 +2871,20 @@
           "kyfan_opt": 3.5046075393698315,
           "lag_samples": 8,
           "lag_time": 0.7679999999999999,
-          "n_eff_bracket_demo": 390,
+          "min_directed_entry_count": 39,
+          "min_directed_exit_count": 39,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 6.42248985827168e-05,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.6350423272642347,
+          "total_off_diag_exchanges": 342,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 2.7937639505375715,
           "vamp2_opt": 3.124080810133785
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.8662304610814662,
-          "H1_pcr_cond_hi_Mres_obs": 0.8662304610814662,
-          "H1_uncond_lo_plugin_full": 0.8662304610814662,
           "H2_MB_active": 0.6529779477189277,
-          "H2_cp_bracket_full": [
-            0.5104981676670464,
-            0.8312729781193341
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.44984143003944815,
-            0.8806976823723679
-          ],
           "H_IS_given_MB_active": 0.681299648914902,
           "M_used": 4,
           "Q_trace": 2.982521812356483,
@@ -2375,24 +2892,26 @@
           "S_MB_active": 0.8662304610814662,
           "active_K": 36,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.6243806479145027,
-            "H1_pcr_cond_hi_Mres_obs": 0.6243806479145027,
-            "H1_uncond_lo_plugin_full": 0.6243806479145027,
             "H2_MB_active": 0.5670870694164059,
-            "H2_cp_bracket_full": [
-              0.4311401752493653,
-              0.7205472757558802
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.37919669275639767,
-              0.7739769648776013
-            ],
             "H_IS_given_MB_active": 0.9231494620818657,
             "M_used": 2,
             "Q_trace": 1.9492259730985484,
             "S_IS_active": 1.5475301099963683,
             "S_MB_active": 0.6243806479145027,
+            "bidirectional_equilibration_sufficient": true,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.013493710483559056,
+            "directed_group_counts": [
+              [
+                4191,
+                71
+              ],
+              [
+                66,
+                1906
+              ]
+            ],
+            "equilibrium_status": "adequately_exchanged_exploratory",
             "gap_H1_minus_H2_MB_active": 0.0572935784980968,
             "gap_pct_of_S_MB_active": 9.17606570438456,
             "group_sizes": [
@@ -2405,18 +2924,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9526450246626221,
-            "n_eff_bracket_demo": 195,
+            "min_directed_entry_count": 66,
+            "min_directed_exit_count": 66,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0,
             "pcr3107_strict_min_s": 0.43698021214394484,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.007560995005298499,
+            "total_off_diag_exchanges": 137,
             "vamp2_hard": 1.901029948004886,
             "vamp2_opt": 1.9075325430144483
           },
           "best_gap_M": 2,
           "best_gap_ratio": 6.350675927401179,
+          "bidirectional_equilibration_sufficient": true,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 2.6830611032115836,
+          "directed_group_counts": [
+            [
+              4191,
+              17,
+              52,
+              2
+            ],
+            [
+              9,
+              394,
+              132,
+              18
+            ],
+            [
+              55,
+              122,
+              1122,
+              31
+            ],
+            [
+              2,
+              23,
+              24,
+              40
+            ]
+          ],
+          "equilibrium_status": "adequately_exchanged_exploratory",
           "evals_top6": [
             1.0000000000000002,
             0.9526450246626219,
@@ -2444,29 +2994,20 @@
           "kyfan_opt": 3.1938770918495254,
           "lag_samples": 16,
           "lag_time": 1.5359999999999998,
-          "n_eff_bracket_demo": 195,
+          "min_directed_entry_count": 51,
+          "min_directed_exit_count": 49,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 1.533397282324207e-07,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.7146335552243914,
+          "total_off_diag_exchanges": 487,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 2.456576394786274,
           "vamp2_opt": 2.690232038498278
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 0.8348215363254458,
-          "H1_pcr_cond_hi_Mres_obs": 0.8348215363254458,
-          "H1_uncond_lo_plugin_full": 0.8348215363254458,
           "H2_MB_active": 0.6442247779326967,
-          "H2_cp_bracket_full": [
-            0.44072943483692456,
-            0.8967431438873821
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.359608578465504,
-            0.9814236678866158
-          ],
           "H_IS_given_MB_active": 0.7044316919346375,
           "M_used": 4,
           "Q_trace": 2.4873825566355405,
@@ -2474,24 +3015,26 @@
           "S_MB_active": 0.8348215363254458,
           "active_K": 36,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.6240175632566679,
-            "H1_pcr_cond_hi_Mres_obs": 0.6240175632566679,
-            "H1_uncond_lo_plugin_full": 0.6240175632566679,
             "H2_MB_active": 0.5664769472994775,
-            "H2_cp_bracket_full": [
-              0.38224606998353466,
-              0.8021759468470501
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.30056285650648684,
-              0.8741199052406622
-            ],
             "H_IS_given_MB_active": 0.9152356650034151,
             "M_used": 2,
             "Q_trace": 1.9074057677673417,
             "S_IS_active": 1.539253228260083,
             "S_MB_active": 0.6240175632566679,
+            "bidirectional_equilibration_sufficient": true,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.012237700047104325,
+            "directed_group_counts": [
+              [
+                4127,
+                135
+              ],
+              [
+                114,
+                1842
+              ]
+            ],
+            "equilibrium_status": "adequately_exchanged_exploratory",
             "gap_H1_minus_H2_MB_active": 0.0575406159571904,
             "gap_pct_of_S_MB_active": 9.220993020916476,
             "group_sizes": [
@@ -2504,18 +3047,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9124845513241704,
-            "n_eff_bracket_demo": 97,
+            "min_directed_entry_count": 114,
+            "min_directed_exit_count": 114,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.2411712329690148,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.009817067312860472,
+            "total_off_diag_exchanges": 249,
             "vamp2_hard": 1.8233852273774387,
             "vamp2_opt": 1.8326280564052726
           },
           "best_gap_M": 2,
           "best_gap_ratio": 5.742148797206605,
+          "bidirectional_equilibration_sufficient": true,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 3.4326464752848382,
+          "directed_group_counts": [
+            [
+              4127,
+              32,
+              102,
+              1
+            ],
+            [
+              1,
+              324,
+              214,
+              5
+            ],
+            [
+              113,
+              195,
+              1055,
+              20
+            ],
+            [
+              0,
+              5,
+              19,
+              5
+            ]
+          ],
+          "equilibrium_status": "adequately_exchanged_exploratory",
           "evals_top6": [
             1.000000000000002,
             0.9124845513241691,
@@ -2543,12 +3117,14 @@
           "kyfan_opt": 2.7608952085719665,
           "lag_samples": 32,
           "lag_time": 3.0719999999999996,
-          "n_eff_bracket_demo": 97,
+          "min_directed_entry_count": 26,
+          "min_directed_exit_count": 24,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 2.3326827635625025e-14,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.6745777663327484,
+          "total_off_diag_exchanges": 707,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 2.0312310904556035,
           "vamp2_opt": 2.2032647610213743
@@ -2600,18 +3176,7 @@
       },
       "lag_scan": [
         {
-          "H1_ht_cond_hi_Mres_obs": 1.257873591533101,
-          "H1_pcr_cond_hi_Mres_obs": 1.257873591533101,
-          "H1_uncond_lo_plugin_full": 1.257873591533101,
           "H2_MB_active": 1.167321939801064,
-          "H2_cp_bracket_full": [
-            1.0842616793755413,
-            1.255126589481596
-          ],
-          "H2_hoeffding_bracket_full": [
-            1.0496663199579468,
-            1.2955522911629194
-          ],
           "H_IS_given_MB_active": 1.1059931484045544,
           "M_used": 4,
           "Q_trace": 3.9321761523094563,
@@ -2619,24 +3184,33 @@
           "S_MB_active": 1.257873591533101,
           "active_K": 53,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.9417495524006184,
-            "H1_pcr_cond_hi_Mres_obs": 0.9417495524006184,
-            "H1_uncond_lo_plugin_full": 0.9417495524006184,
             "H2_MB_active": 0.8683086448373434,
-            "H2_cp_bracket_full": [
-              0.8019422677868507,
-              0.9367938154067861
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.7797599956544502,
-              0.9617899422416303
-            ],
             "H_IS_given_MB_active": 1.422117187537037,
             "M_used": 3,
             "Q_trace": 2.981747474690578,
             "S_IS_active": 2.3638667399376554,
             "S_MB_active": 0.9417495524006184,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.2733493645204552,
+            "directed_group_counts": [
+              [
+                2568,
+                20,
+                1
+              ],
+              [
+                20,
+                3031,
+                1
+              ],
+              [
+                0,
+                2,
+                606
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.07344090756327504,
             "gap_pct_of_S_MB_active": 7.798348018968149,
             "group_sizes": [
@@ -2651,18 +3225,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 2.989975294143911,
-            "n_eff_bracket_demo": 1562,
+            "min_directed_entry_count": 2,
+            "min_directed_exit_count": 2,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.11303778757086307,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.050289331507700985,
+            "total_off_diag_exchanges": 44,
             "vamp2_hard": 2.9637220906737705,
             "vamp2_opt": 2.9800166783630653
           },
           "best_gap_M": 3,
           "best_gap_ratio": 4.845741144618445,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 0.8531134759077765,
+          "directed_group_counts": [
+            [
+              2564,
+              0,
+              1,
+              19
+            ],
+            [
+              1,
+              1024,
+              0,
+              30
+            ],
+            [
+              0,
+              1,
+              610,
+              2
+            ],
+            [
+              18,
+              31,
+              2,
+              1946
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             1.0000000000000004,
             0.9978021373893404,
@@ -2690,29 +3295,20 @@
           "kyfan_opt": 3.9520484377970524,
           "lag_samples": 1,
           "lag_time": 0.12,
-          "n_eff_bracket_demo": 1562,
+          "min_directed_entry_count": 3,
+          "min_directed_exit_count": 3,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.1161513054217354,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.116918570587485,
+          "total_off_diag_exchanges": 105,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.8669992175681402,
           "vamp2_opt": 3.9056014121017038
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 1.2574831633950139,
-          "H1_pcr_cond_hi_Mres_obs": 1.2574831633950139,
-          "H1_uncond_lo_plugin_full": 1.2574831633950139,
           "H2_MB_active": 1.1668450740743948,
-          "H2_cp_bracket_full": [
-            1.0842616793755413,
-            1.255126589481596
-          ],
-          "H2_hoeffding_bracket_full": [
-            1.0492423740812107,
-            1.2950102008090578
-          ],
           "H_IS_given_MB_active": 1.1065268644878046,
           "M_used": 4,
           "Q_trace": 3.894216563176766,
@@ -2720,24 +3316,33 @@
           "S_MB_active": 1.2574831633950139,
           "active_K": 53,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.9406025442354162,
-            "H1_pcr_cond_hi_Mres_obs": 0.9406025442354162,
-            "H1_uncond_lo_plugin_full": 0.9406025442354162,
             "H2_MB_active": 0.8668497377213653,
-            "H2_cp_bracket_full": [
-              0.8019422677868507,
-              0.9367938154067861
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.7784246358879091,
-              0.960188191151831
-            ],
             "H_IS_given_MB_active": 1.423407483647402,
             "M_used": 3,
             "Q_trace": 2.9689916651964947,
             "S_IS_active": 2.3640100278828178,
             "S_MB_active": 0.9406025442354162,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.2935927423417727,
+            "directed_group_counts": [
+              [
+                2559,
+                25,
+                0
+              ],
+              [
+                23,
+                3030,
+                7
+              ],
+              [
+                0,
+                7,
+                597
+              ]
+            ],
+            "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
             "gap_H1_minus_H2_MB_active": 0.07375280651405092,
             "gap_pct_of_S_MB_active": 7.841017118872675,
             "group_sizes": [
@@ -2752,18 +3357,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 2.9847775431006656,
-            "n_eff_bracket_demo": 1562,
+            "min_directed_entry_count": 7,
+            "min_directed_exit_count": 7,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.22093575698835183,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.04010586367296942,
+            "total_off_diag_exchanges": 62,
             "vamp2_hard": 2.938505249305319,
             "vamp2_opt": 2.969706759257043
           },
           "best_gap_M": 3,
           "best_gap_ratio": 5.540158960519209,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 0.5287887020815205,
+          "directed_group_counts": [
+            [
+              2559,
+              0,
+              0,
+              25
+            ],
+            [
+              2,
+              1003,
+              0,
+              49
+            ],
+            [
+              0,
+              1,
+              606,
+              4
+            ],
+            [
+              21,
+              52,
+              5,
+              1921
+            ]
+          ],
+          "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
           "evals_top6": [
             0.9999999999999999,
             0.9966202877493981,
@@ -2791,29 +3427,20 @@
           "kyfan_opt": 3.919166855217852,
           "lag_samples": 2,
           "lag_time": 0.24,
-          "n_eff_bracket_demo": 1562,
+          "min_directed_entry_count": 5,
+          "min_directed_exit_count": 5,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.14705852580496065,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.10487854861285106,
+          "total_off_diag_exchanges": 159,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.7951964421650337,
           "vamp2_opt": 3.842790145855871
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 1.256082281555479,
-          "H1_pcr_cond_hi_Mres_obs": 1.256082281555479,
-          "H1_uncond_lo_plugin_full": 1.256082281555479,
           "H2_MB_active": 1.1651020558901524,
-          "H2_cp_bracket_full": [
-            1.0466880269089003,
-            1.2888832524658829
-          ],
-          "H2_hoeffding_bracket_full": [
-            1.0005906906704674,
-            1.3512174037371611
-          ],
           "H_IS_given_MB_active": 1.1082143447846682,
           "M_used": 4,
           "Q_trace": 3.808788972547374,
@@ -2821,24 +3448,33 @@
           "S_MB_active": 1.256082281555479,
           "active_K": 53,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.9406752038890056,
-            "H1_pcr_cond_hi_Mres_obs": 0.9406752038890056,
-            "H1_uncond_lo_plugin_full": 0.9406752038890056,
             "H2_MB_active": 0.8669557579410467,
-            "H2_cp_bracket_full": [
-              0.7753615183632429,
-              0.9670258468550466
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.7423368896328291,
-              1.0016773251475908
-            ],
             "H_IS_given_MB_active": 1.4236214224511412,
             "M_used": 3,
             "Q_trace": 2.949956999472573,
             "S_IS_active": 2.3642966263401477,
             "S_MB_active": 0.9406752038890056,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.2116135770038227,
+            "directed_group_counts": [
+              [
+                2543,
+                41,
+                1
+              ],
+              [
+                38,
+                3009,
+                10
+              ],
+              [
+                0,
+                11,
+                593
+              ]
+            ],
+            "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
             "gap_H1_minus_H2_MB_active": 0.07371944594795887,
             "gap_pct_of_S_MB_active": 7.836865013894568,
             "group_sizes": [
@@ -2853,18 +3489,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 2.9706891364525077,
-            "n_eff_bracket_demo": 781,
+            "min_directed_entry_count": 11,
+            "min_directed_exit_count": 11,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.186215976726369,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.040958310178708546,
+            "total_off_diag_exchanges": 101,
             "vamp2_hard": 2.9012672433920907,
             "vamp2_opt": 2.941904040281054
           },
           "best_gap_M": 3,
           "best_gap_ratio": 5.537617953995919,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 0.6652786184845177,
+          "directed_group_counts": [
+            [
+              2543,
+              0,
+              1,
+              41
+            ],
+            [
+              6,
+              960,
+              0,
+              86
+            ],
+            [
+              0,
+              1,
+              593,
+              10
+            ],
+            [
+              32,
+              95,
+              10,
+              1868
+            ]
+          ],
+          "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
           "evals_top6": [
             0.9999999999999998,
             0.9922801293098615,
@@ -2892,29 +3559,20 @@
           "kyfan_opt": 3.8511264667610137,
           "lag_samples": 4,
           "lag_time": 0.48,
-          "n_eff_bracket_demo": 781,
+          "min_directed_entry_count": 11,
+          "min_directed_exit_count": 11,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.06862862384208242,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.11823860026019506,
+          "total_off_diag_exchanges": 282,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.6392107194865946,
           "vamp2_opt": 3.7170739328818234
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 1.2575852472897513,
-          "H1_pcr_cond_hi_Mres_obs": 1.2575852472897513,
-          "H1_uncond_lo_plugin_full": 1.2575852472897513,
           "H2_MB_active": 1.1668643313119527,
-          "H2_cp_bracket_full": [
-            1.0056353503757616,
-            1.3528262342534834
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.9367157497278233,
-            1.4422787590686512
-          ],
           "H_IS_given_MB_active": 1.1072846655570816,
           "M_used": 4,
           "Q_trace": 3.6703065525091905,
@@ -2922,24 +3580,33 @@
           "S_MB_active": 1.2575852472897513,
           "active_K": 53,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.941365804265503,
-            "H1_pcr_cond_hi_Mres_obs": 0.941365804265503,
-            "H1_uncond_lo_plugin_full": 0.941365804265503,
             "H2_MB_active": 0.8678233275988944,
-            "H2_cp_bracket_full": [
-              0.7371157217683396,
-              1.0100564971202568
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.6922762597524436,
-              1.0644681175957422
-            ],
             "H_IS_given_MB_active": 1.42350410858133,
             "M_used": 3,
             "Q_trace": 2.919865425266157,
             "S_IS_active": 2.364869912846832,
             "S_MB_active": 0.941365804265503,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.12740283594214102,
+            "directed_group_counts": [
+              [
+                2518,
+                68,
+                2
+              ],
+              [
+                62,
+                2971,
+                15
+              ],
+              [
+                0,
+                17,
+                589
+              ]
+            ],
+            "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
             "gap_H1_minus_H2_MB_active": 0.07354247666660862,
             "gap_pct_of_S_MB_active": 7.812316565289925,
             "group_sizes": [
@@ -2954,18 +3621,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 2.9423651973328773,
-            "n_eff_bracket_demo": 390,
+            "min_directed_entry_count": 17,
+            "min_directed_exit_count": 17,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.2545114814032082,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.041423014957438276,
+            "total_off_diag_exchanges": 164,
             "vamp2_hard": 2.8432241400961416,
             "vamp2_opt": 2.8866259156908267
           },
           "best_gap_M": 3,
           "best_gap_ratio": 5.454199194011822,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 0.849082233967403,
+          "directed_group_counts": [
+            [
+              2514,
+              4,
+              2,
+              64
+            ],
+            [
+              8,
+              881,
+              0,
+              157
+            ],
+            [
+              0,
+              3,
+              597,
+              13
+            ],
+            [
+              54,
+              166,
+              14,
+              1765
+            ]
+          ],
+          "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
           "evals_top6": [
             0.9999999999999991,
             0.9820139371302008,
@@ -2993,29 +3691,20 @@
           "kyfan_opt": 3.726113072686741,
           "lag_samples": 8,
           "lag_time": 0.96,
-          "n_eff_bracket_demo": 390,
+          "min_directed_entry_count": 16,
+          "min_directed_exit_count": 16,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 0.021592418193033754,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.1390789211507587,
+          "total_off_diag_exchanges": 485,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.4080920058963944,
           "vamp2_opt": 3.500886647812522
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 1.258845082343775,
-          "H1_pcr_cond_hi_Mres_obs": 1.258845082343775,
-          "H1_uncond_lo_plugin_full": 1.258845082343775,
           "H2_MB_active": 1.1691494636253432,
-          "H2_cp_bracket_full": [
-            0.9329588582579261,
-            1.4268232135664316
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.848943262628137,
-            1.5865459757789913
-          ],
           "H_IS_given_MB_active": 1.1052959021848299,
           "M_used": 4,
           "Q_trace": 3.4451515461950164,
@@ -3023,24 +3712,33 @@
           "S_MB_active": 1.258845082343775,
           "active_K": 53,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.9415754307152834,
-            "H1_pcr_cond_hi_Mres_obs": 0.9415754307152834,
-            "H1_uncond_lo_plugin_full": 0.9415754307152834,
             "H2_MB_active": 0.8680736589313743,
-            "H2_cp_bracket_full": [
-              0.6857584900385061,
-              1.07612628892818
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.6217661701351896,
-              1.1591284071839187
-            ],
             "H_IS_given_MB_active": 1.4225655538133213,
             "M_used": 3,
             "Q_trace": 2.8596725767071747,
             "S_IS_active": 2.3641409845286034,
             "S_MB_active": 0.9415754307152834,
+            "bidirectional_equilibration_sufficient": true,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.09745346204032196,
+            "directed_group_counts": [
+              [
+                2472,
+                114,
+                3
+              ],
+              [
+                101,
+                2909,
+                29
+              ],
+              [
+                0,
+                32,
+                574
+              ]
+            ],
+            "equilibrium_status": "adequately_exchanged_exploratory",
             "gap_H1_minus_H2_MB_active": 0.07350177178390904,
             "gap_pct_of_S_MB_active": 7.8062542188544795,
             "group_sizes": [
@@ -3055,18 +3753,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 2.8875524105922903,
-            "n_eff_bracket_demo": 195,
+            "min_directed_entry_count": 32,
+            "min_directed_exit_count": 32,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.19288348601257546,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.04155172731789358,
+            "total_off_diag_exchanges": 279,
             "vamp2_hard": 2.729917671822069,
             "vamp2_opt": 2.781957485262875
           },
           "best_gap_M": 3,
           "best_gap_ratio": 4.945475330964682,
+          "bidirectional_equilibration_sufficient": true,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 1.2758363815973837,
+          "directed_group_counts": [
+            [
+              2468,
+              7,
+              3,
+              107
+            ],
+            [
+              16,
+              788,
+              0,
+              265
+            ],
+            [
+              0,
+              16,
+              574,
+              16
+            ],
+            [
+              85,
+              266,
+              29,
+              1594
+            ]
+          ],
+          "equilibrium_status": "adequately_exchanged_exploratory",
           "evals_top6": [
             0.9999999999999991,
             0.9600616880413978,
@@ -3094,29 +3823,20 @@
           "kyfan_opt": 3.528959567701658,
           "lag_samples": 16,
           "lag_time": 1.92,
-          "n_eff_bracket_demo": 195,
+          "min_directed_entry_count": 32,
+          "min_directed_exit_count": 32,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 0.0012037258259992955,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.2274813844784005,
+          "total_off_diag_exchanges": 810,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 3.0742993696174055,
           "vamp2_opt": 3.1933606264539964
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 1.064755136038713,
-          "H1_pcr_cond_hi_Mres_obs": 1.064755136038713,
-          "H1_uncond_lo_plugin_full": 1.064755136038713,
           "H2_MB_active": 0.9450569575515191,
-          "H2_cp_bracket_full": [
-            0.6687012868029168,
-            1.2671319441465525
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.5770767775970934,
-            1.4339514779050158
-          ],
           "H_IS_given_MB_active": 1.2992216298558468,
           "M_used": 4,
           "Q_trace": 3.030968919918263,
@@ -3124,24 +3844,33 @@
           "S_MB_active": 1.064755136038713,
           "active_K": 53,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.9437497155924841,
-            "H1_pcr_cond_hi_Mres_obs": 0.9437497155924841,
-            "H1_uncond_lo_plugin_full": 0.9437497155924841,
             "H2_MB_active": 0.8705570880609287,
-            "H2_cp_bracket_full": [
-              0.6099731377742075,
-              1.1710097087214335
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.5249274950386154,
-              1.3151801862465395
-            ],
             "H_IS_given_MB_active": 1.4202270503020757,
             "M_used": 3,
             "Q_trace": 2.7459761875964355,
             "S_IS_active": 2.3639767658945603,
             "S_MB_active": 0.9437497155924841,
+            "bidirectional_equilibration_sufficient": true,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.07765212688865951,
+            "directed_group_counts": [
+              [
+                2390,
+                190,
+                9
+              ],
+              [
+                167,
+                2794,
+                55
+              ],
+              [
+                0,
+                64,
+                549
+              ]
+            ],
+            "equilibrium_status": "adequately_exchanged_exploratory",
             "gap_H1_minus_H2_MB_active": 0.07319262753155542,
             "gap_pct_of_S_MB_active": 7.755512539212289,
             "group_sizes": [
@@ -3156,18 +3885,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 2.7791125826127234,
-            "n_eff_bracket_demo": 97,
+            "min_directed_entry_count": 64,
+            "min_directed_exit_count": 64,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0,
             "pcr3107_strict_min_s": 0.08129949878005781,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.04232388396897402,
+            "total_off_diag_exchanges": 485,
             "vamp2_hard": 2.5260764688021653,
             "vamp2_opt": 2.583854668610193
           },
           "best_gap_M": 3,
           "best_gap_ratio": 4.154365434930638,
+          "bidirectional_equilibration_sufficient": true,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 2.7554468628666258,
+          "directed_group_counts": [
+            [
+              2386,
+              187,
+              9,
+              3
+            ],
+            [
+              136,
+              2508,
+              55,
+              115
+            ],
+            [
+              0,
+              42,
+              549,
+              22
+            ],
+            [
+              31,
+              109,
+              0,
+              66
+            ]
+          ],
+          "equilibrium_status": "adequately_exchanged_exploratory",
           "evals_top6": [
             0.9999999999999994,
             0.9143945461236376,
@@ -3195,12 +3955,14 @@
           "kyfan_opt": 3.2171018694334306,
           "lag_samples": 32,
           "lag_time": 3.84,
-          "n_eff_bracket_demo": 97,
+          "min_directed_entry_count": 64,
+          "min_directed_exit_count": 64,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0,
           "pcr3107_strict_min_s": 1.0370479068789504e-09,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.6967672452908807,
+          "total_off_diag_exchanges": 709,
           "unassigned_mass_u": 0.0,
           "vamp2_hard": 2.6086857962032237,
           "vamp2_opt": 2.7756892839799048
@@ -3252,18 +4014,7 @@
       },
       "lag_scan": [
         {
-          "H1_ht_cond_hi_Mres_obs": 1.2440909383512315,
-          "H1_pcr_cond_hi_Mres_obs": 1.2458640924160669,
-          "H1_uncond_lo_plugin_full": 1.1940077366342754,
           "H2_MB_active": 0.9584387056932244,
-          "H2_cp_bracket_full": [
-            0.9063143632603302,
-            1.0747649762838918
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.874869016438214,
-            1.1089535735587424
-          ],
           "H_IS_given_MB_active": 2.1182565787952803,
           "M_used": 4,
           "Q_trace": 3.9849198421264096,
@@ -3271,24 +4022,33 @@
           "S_MB_active": 1.1318878310222518,
           "active_K": 60,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.75467817535332,
-            "H1_pcr_cond_hi_Mres_obs": 0.7564513294181555,
-            "H1_uncond_lo_plugin_full": 0.7045949736363639,
             "H2_MB_active": 0.4185100094928403,
-            "H2_cp_bracket_full": [
-              0.40249736471653375,
-              0.5002977775560027
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.3811704878020536,
-              0.5174327335436121
-            ],
             "H_IS_given_MB_active": 2.615324182896348,
             "M_used": 3,
             "Q_trace": 2.9975075696941147,
             "S_IS_active": 3.2501444098175316,
             "S_MB_active": 0.6348202269211839,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.06283293794419864,
+            "directed_group_counts": [
+              [
+                3897,
+                1,
+                0
+              ],
+              [
+                0,
+                651,
+                0
+              ],
+              [
+                1,
+                0,
+                340
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.2163102174283436,
             "gap_pct_of_S_MB_active": 34.07424783508034,
             "group_sizes": [
@@ -3303,18 +4063,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 2.99788376205868,
-            "n_eff_bracket_demo": 1250,
+            "min_directed_entry_count": 0,
+            "min_directed_exit_count": 0,
             "pcr3107_loose_pass_count": 1,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.7455453266090943,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.009411344723830317,
+            "total_off_diag_exchanges": 2,
             "vamp2_hard": 2.9950185240783167,
             "vamp2_opt": 2.9957701226637483
           },
           "best_gap_M": 3,
           "best_gap_ratio": 5.039992145587792,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 1.1556093815235797,
+          "directed_group_counts": [
+            [
+              2656,
+              1,
+              11,
+              0
+            ],
+            [
+              0,
+              651,
+              0,
+              0
+            ],
+            [
+              10,
+              0,
+              1220,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              340
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             0.9999999999999998,
             0.9993657411926097,
@@ -3342,29 +4133,20 @@
           "kyfan_opt": 3.99041459886375,
           "lag_samples": 1,
           "lag_time": 0.12,
-          "n_eff_bracket_demo": 1250,
+          "min_directed_entry_count": 0,
+          "min_directed_exit_count": 0,
           "pcr3107_loose_pass_count": 1,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.46711192258088524,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.10215049232062623,
+          "total_off_diag_exchanges": 23,
           "unassigned_mass_u": 0.01539999999999997,
           "vamp2_hard": 3.9700018451444246,
           "vamp2_opt": 3.9808875846727214
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 1.250816450514268,
-          "H1_pcr_cond_hi_Mres_obs": 1.2525896045791034,
-          "H1_uncond_lo_plugin_full": 1.200733248797312,
           "H2_MB_active": 0.9718365505406666,
-          "H2_cp_bracket_full": [
-            0.918435770394566,
-            1.0886390805057866
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.8868073716629297,
-            1.1240645841168808
-          ],
           "H_IS_given_MB_active": 2.109301059499151,
           "M_used": 4,
           "Q_trace": 3.9713589225822252,
@@ -3372,24 +4154,33 @@
           "S_MB_active": 1.1387185360426015,
           "active_K": 60,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.7552397822837391,
-            "H1_pcr_cond_hi_Mres_obs": 0.7570129363485746,
-            "H1_uncond_lo_plugin_full": 0.705156580566783,
             "H2_MB_active": 0.41911662234582864,
-            "H2_cp_bracket_full": [
-              0.40249736471653375,
-              0.5002977775560027
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.3817369960207654,
-              0.5180819688335804
-            ],
             "H_IS_given_MB_active": 2.612628977669503,
             "M_used": 3,
             "Q_trace": 2.9950081895875273,
             "S_IS_active": 3.248019595541752,
             "S_MB_active": 0.6353906178722493,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.0780270304391433,
+            "directed_group_counts": [
+              [
+                3885,
+                2,
+                0
+              ],
+              [
+                0,
+                650,
+                0
+              ],
+              [
+                2,
+                0,
+                339
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.21627399552642063,
             "gap_pct_of_S_MB_active": 34.03795861051011,
             "group_sizes": [
@@ -3404,18 +4195,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 2.9958010067882554,
-            "n_eff_bracket_demo": 1250,
+            "min_directed_entry_count": 0,
+            "min_directed_exit_count": 0,
             "pcr3107_loose_pass_count": 1,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.7362109824216442,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.013124980760059746,
+            "total_off_diag_exchanges": 4,
             "vamp2_hard": 2.9900299577564278,
             "vamp2_opt": 2.991612275217411
           },
           "best_gap_M": 3,
           "best_gap_ratio": 4.444629067354575,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 1.46527508309521,
+          "directed_group_counts": [
+            [
+              2596,
+              2,
+              20,
+              0
+            ],
+            [
+              0,
+              650,
+              0,
+              0
+            ],
+            [
+              20,
+              0,
+              1249,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              339
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             1.0000000000000002,
             0.9987507589159029,
@@ -3443,29 +4265,20 @@
           "kyfan_opt": 3.982690452740221,
           "lag_samples": 2,
           "lag_time": 0.24,
-          "n_eff_bracket_demo": 1250,
+          "min_directed_entry_count": 0,
+          "min_directed_exit_count": 0,
           "pcr3107_loose_pass_count": 1,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.24383446169156364,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.12780017879279837,
+          "total_off_diag_exchanges": 44,
           "unassigned_mass_u": 0.01539999999999997,
           "vamp2_hard": 3.9432920848931534,
           "vamp2_opt": 3.9655630537487894
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 1.249861506254956,
-          "H1_pcr_cond_hi_Mres_obs": 1.2516346603197914,
-          "H1_uncond_lo_plugin_full": 1.199778304538,
           "H2_MB_active": 0.9698120641791755,
-          "H2_cp_bracket_full": [
-            0.8825929135208833,
-            1.12435543481485
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.8385407883622887,
-            1.1764939346926322
-          ],
           "H_IS_given_MB_active": 2.1099268595890903,
           "M_used": 4,
           "Q_trace": 3.9471276809538134,
@@ -3473,24 +4286,33 @@
           "S_MB_active": 1.1377486556248562,
           "active_K": 60,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.7554591661824304,
-            "H1_pcr_cond_hi_Mres_obs": 0.7572323202472658,
-            "H1_uncond_lo_plugin_full": 0.7053759644654742,
             "H2_MB_active": 0.41937869275775463,
-            "H2_cp_bracket_full": [
-              0.3845296722743499,
-              0.5239737953627422
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.35362793172419277,
-              0.5479164111591163
-            ],
             "H_IS_given_MB_active": 2.612062082088101,
             "M_used": 3,
             "Q_trace": 2.9899913801642617,
             "S_IS_active": 3.2476755152139476,
             "S_MB_active": 0.635613433125846,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.11371537092013985,
+            "directed_group_counts": [
+              [
+                3872,
+                4,
+                0
+              ],
+              [
+                0,
+                648,
+                0
+              ],
+              [
+                4,
+                0,
+                337
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.21623474036809132,
             "gap_pct_of_S_MB_active": 34.019850603956435,
             "group_sizes": [
@@ -3505,18 +4327,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 2.9919334289618353,
-            "n_eff_bracket_demo": 625,
+            "min_directed_entry_count": 0,
+            "min_directed_exit_count": 0,
             "pcr3107_loose_pass_count": 1,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.6868091451937485,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.019686165844813308,
+            "total_off_diag_exchanges": 8,
             "vamp2_hard": 2.9800373631164456,
             "vamp2_opt": 2.9839052275227527
           },
           "best_gap_M": 3,
           "best_gap_ratio": 3.9746004809956084,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 1.91682431365774,
+          "directed_group_counts": [
+            [
+              2578,
+              4,
+              36,
+              0
+            ],
+            [
+              0,
+              648,
+              0,
+              0
+            ],
+            [
+              36,
+              0,
+              1222,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              337
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             0.9999999999999998,
             0.9976747564776938,
@@ -3544,29 +4397,20 @@
           "kyfan_opt": 3.9691139458557583,
           "lag_samples": 4,
           "lag_time": 0.48,
-          "n_eff_bracket_demo": 625,
+          "min_directed_entry_count": 0,
+          "min_directed_exit_count": 0,
           "pcr3107_loose_pass_count": 1,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.15142041459016214,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.1495695161425481,
+          "total_off_diag_exchanges": 80,
           "unassigned_mass_u": 0.01539999999999997,
           "vamp2_hard": 3.8961527363580206,
           "vamp2_opt": 3.9387869901198274
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 1.282408363166223,
-          "H1_pcr_cond_hi_Mres_obs": 1.2841815172310584,
-          "H1_uncond_lo_plugin_full": 1.232325161449267,
           "H2_MB_active": 1.0398640367582184,
-          "H2_cp_bracket_full": [
-            0.896398979864071,
-            1.2612115760658837
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.8293344163725539,
-            1.3513193245442356
-          ],
           "H_IS_given_MB_active": 2.076284291626571,
           "M_used": 4,
           "Q_trace": 3.879647337018114,
@@ -3574,24 +4418,33 @@
           "S_MB_active": 1.1708045736740815,
           "active_K": 60,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.7553196771123629,
-            "H1_pcr_cond_hi_Mres_obs": 0.7570928311771984,
-            "H1_uncond_lo_plugin_full": 0.7052364753954068,
             "H2_MB_active": 0.41929427664378494,
-            "H2_cp_bracket_full": [
-              0.35657286942562477,
-              0.5553797468280541
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.31326494254718457,
-              0.5912856840257955
-            ],
             "H_IS_given_MB_active": 2.6116171029752,
             "M_used": 3,
             "Q_trace": 2.979885722220044,
             "S_IS_active": 3.2470888653006527,
             "S_MB_active": 0.6354717623254524,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.11056580609215629,
+            "directed_group_counts": [
+              [
+                3853,
+                8,
+                0
+              ],
+              [
+                0,
+                644,
+                0
+              ],
+              [
+                8,
+                0,
+                333
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.2161774856816675,
             "gap_pct_of_S_MB_active": 34.01842512884998,
             "group_sizes": [
@@ -3606,18 +4459,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 2.983330518759333,
-            "n_eff_bracket_demo": 312,
+            "min_directed_entry_count": 0,
+            "min_directed_exit_count": 0,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.6267080757122018,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.030146589039074745,
+            "total_off_diag_exchanges": 16,
             "vamp2_hard": 2.9599921087286427,
             "vamp2_opt": 2.9668184806939903
           },
           "best_gap_M": 3,
           "best_gap_ratio": 3.738579605111259,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 3.503511350249373,
+          "directed_group_counts": [
+            [
+              2230,
+              8,
+              90,
+              0
+            ],
+            [
+              0,
+              644,
+              0,
+              0
+            ],
+            [
+              92,
+              0,
+              1441,
+              0
+            ],
+            [
+              4,
+              0,
+              4,
+              333
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             0.9999999999999991,
             0.9947072466337835,
@@ -3645,29 +4529,20 @@
           "kyfan_opt": 3.9407977159550116,
           "lag_samples": 8,
           "lag_time": 0.96,
-          "n_eff_bracket_demo": 312,
+          "min_directed_entry_count": 0,
+          "min_directed_exit_count": 0,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.10350371254359338,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.2550734662913712,
+          "total_off_diag_exchanges": 198,
           "unassigned_mass_u": 0.01539999999999997,
           "vamp2_hard": 3.7695733649128225,
           "vamp2_opt": 3.8835619143997393
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 1.214999540897486,
-          "H1_pcr_cond_hi_Mres_obs": 1.2167726949623214,
-          "H1_uncond_lo_plugin_full": 1.16491633918053,
           "H2_MB_active": 0.9028085191898936,
-          "H2_cp_bracket_full": [
-            0.7211736009909854,
-            1.1913599898898408
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.635856070933459,
-            1.2927060011105087
-          ],
           "H_IS_given_MB_active": 2.1544067789570516,
           "M_used": 4,
           "Q_trace": 3.5922489776354194,
@@ -3675,24 +4550,33 @@
           "S_MB_active": 1.1023414188206009,
           "active_K": 60,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.7540669876482021,
-            "H1_pcr_cond_hi_Mres_obs": 0.7558401417130376,
-            "H1_uncond_lo_plugin_full": 0.703983785931246,
             "H2_MB_active": 0.41807061907793747,
-            "H2_cp_bracket_full": [
-              0.31662100152870964,
-              0.5993900435562961
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.2553576099856293,
-              0.6545337353840662
-            ],
             "H_IS_given_MB_active": 2.6225487180686535,
             "M_used": 3,
             "Q_trace": 2.954945638847371,
             "S_IS_active": 3.256748197777651,
             "S_MB_active": 0.6341994797089983,
+            "bidirectional_equilibration_sufficient": false,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.12986447323833045,
+            "directed_group_counts": [
+              [
+                3835,
+                16,
+                0
+              ],
+              [
+                0,
+                636,
+                2
+              ],
+              [
+                16,
+                0,
+                325
+              ]
+            ],
+            "equilibrium_status": "non_equilibrated_insufficient_exchanges",
             "gap_H1_minus_H2_MB_active": 0.2161288606310608,
             "gap_pct_of_S_MB_active": 34.07900314428376,
             "group_sizes": [
@@ -3707,18 +4591,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 2.962304061893387,
-            "n_eff_bracket_demo": 156,
+            "min_directed_entry_count": 2,
+            "min_directed_exit_count": 2,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.4023755967654259,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.04107342880659459,
+            "total_off_diag_exchanges": 34,
             "vamp2_hard": 2.9109896633856525,
             "vamp2_opt": 2.9253888343348065
           },
           "best_gap_M": 3,
           "best_gap_ratio": 3.2872352904461106,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 11.631874578247002,
+          "directed_group_counts": [
+            [
+              2515,
+              0,
+              283,
+              0
+            ],
+            [
+              0,
+              636,
+              0,
+              2
+            ],
+            [
+              263,
+              16,
+              774,
+              0
+            ],
+            [
+              16,
+              0,
+              0,
+              325
+            ]
+          ],
+          "equilibrium_status": "non_equilibrated_insufficient_exchanges",
           "evals_top6": [
             1.0000000000000018,
             0.9870773441520707,
@@ -3746,29 +4661,20 @@
           "kyfan_opt": 3.880868454192458,
           "lag_samples": 16,
           "lag_time": 1.92,
-          "n_eff_bracket_demo": 156,
+          "min_directed_entry_count": 2,
+          "min_directed_exit_count": 2,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.007158249373003235,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.5621371809847405,
+          "total_off_diag_exchanges": 580,
           "unassigned_mass_u": 0.01539999999999997,
           "vamp2_hard": 3.3173281994640647,
           "vamp2_opt": 3.769149377134568
         },
         {
-          "H1_ht_cond_hi_Mres_obs": 1.003116851975321,
-          "H1_pcr_cond_hi_Mres_obs": 1.0048900060401564,
-          "H1_uncond_lo_plugin_full": 0.953033650258365,
           "H2_MB_active": 0.6025424025915399,
-          "H2_cp_bracket_full": [
-            0.41390763634915045,
-            0.9315400531419573
-          ],
-          "H2_hoeffding_bracket_full": [
-            0.3122793400592858,
-            1.0131128157875375
-          ],
           "H_IS_given_MB_active": 2.371201506401206,
           "M_used": 4,
           "Q_trace": 3.6144086875053807,
@@ -3776,24 +4682,26 @@
           "S_MB_active": 0.8871447004353021,
           "active_K": 60,
           "bestM_grouping": {
-            "H1_ht_cond_hi_Mres_obs": 0.6268890011265255,
-            "H1_pcr_cond_hi_Mres_obs": 0.6286621551913609,
-            "H1_uncond_lo_plugin_full": 0.5768057994095693,
             "H2_MB_active": 0.3915852400601616,
-            "H2_cp_bracket_full": [
-              0.2520731700490769,
-              0.6508851492233874
-            ],
-            "H2_hoeffding_bracket_full": [
-              0.15500131406546303,
-              0.718005683164312
-            ],
             "H_IS_given_MB_active": 2.7533138879254757,
             "M_used": 2,
             "Q_trace": 1.9589693871164067,
             "S_IS_active": 3.2583462068365083,
             "S_MB_active": 0.505032318911033,
+            "bidirectional_equilibration_sufficient": true,
+            "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
             "davis_kahan_bound": 0.17776549562555846,
+            "directed_group_counts": [
+              [
+                3803,
+                32
+              ],
+              [
+                32,
+                947
+              ]
+            ],
+            "equilibrium_status": "adequately_exchanged_exploratory",
             "gap_H1_minus_H2_MB_active": 0.11344707885087135,
             "gap_pct_of_S_MB_active": 22.463330484569706,
             "group_sizes": [
@@ -3806,18 +4714,49 @@
             ],
             "is_psd": false,
             "kyfan_opt": 1.9669004919428255,
-            "n_eff_bracket_demo": 78,
+            "min_directed_entry_count": 32,
+            "min_directed_exit_count": 32,
             "pcr3107_loose_pass_count": 0,
             "pcr3107_strict_max_tv": 1.0000000000000002,
             "pcr3107_strict_min_s": 0.31406169640484466,
             "pcr3107_strict_pass_count": 0,
             "sin_theta_sq": 0.07812350904784515,
+            "total_off_diag_exchanges": 64,
             "vamp2_hard": 1.919622285426417,
             "vamp2_opt": 1.934896561319278
           },
           "best_gap_M": 2,
           "best_gap_ratio": 2.347921755531078,
+          "bidirectional_equilibration_sufficient": false,
+          "confidence_brackets_note": "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states.",
           "davis_kahan_bound": 2.476963806514956,
+          "directed_group_counts": [
+            [
+              3350,
+              30,
+              0,
+              98
+            ],
+            [
+              0,
+              620,
+              18,
+              0
+            ],
+            [
+              32,
+              0,
+              309,
+              0
+            ],
+            [
+              75,
+              2,
+              0,
+              280
+            ]
+          ],
+          "equilibrium_status": "limited_bidirectional_exchanges_not_converged",
           "evals_top6": [
             1.0,
             0.9669004919428253,
@@ -3845,12 +4784,14 @@
           "kyfan_opt": 3.7313581846286756,
           "lag_samples": 32,
           "lag_time": 3.84,
-          "n_eff_bracket_demo": 78,
+          "min_directed_entry_count": 18,
+          "min_directed_exit_count": 18,
           "pcr3107_loose_pass_count": 0,
           "pcr3107_strict_max_tv": 1.0000000000000002,
           "pcr3107_strict_min_s": 0.009086622644960683,
           "pcr3107_strict_pass_count": 0,
           "sin_theta_sq": 0.3300730142167294,
+          "total_off_diag_exchanges": 255,
           "unassigned_mass_u": 0.01539999999999997,
           "vamp2_hard": 3.3069068295393684,
           "vamp2_opt": 3.49476101802728

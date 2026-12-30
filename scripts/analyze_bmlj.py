@@ -13,8 +13,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _guard import enforce_no_optimize, write_canonical_json
 from prove_theorem_1 import spectral_pcca_metabasins
-from prove_theorem_2 import h_atom_f, sharp_h1_interval_over_c
-from prove_theorem_4 import cp_ci, eval_pcr3107_on_groups, reversible_P_from_counts
+from prove_theorem_4 import reversible_P_from_counts
 
 enforce_no_optimize()
 
@@ -61,20 +60,49 @@ def entropy_estimators_from_counts(counts: np.ndarray) -> dict:
     }
 
 
+def eval_pcr3107_on_groups(P: np.ndarray, groups: list[list[int]], k_mult: int = 20, eps: float = 0.05, eta: float = 0.10) -> list[dict]:
+    from prove_theorem_4 import eval_pcr3107_on_groups as _eval
+    return _eval(P, groups, k_mult=k_mult, eps=eps, eta=eta)
+
+
 def compute_grouping_metrics(
+    C_raw: np.ndarray,
     P: np.ndarray,
     pi_act: np.ndarray,
     active: list[int],
-    d: dict,
     all_counts: np.ndarray,
     top_counts: np.ndarray,
-    lag_s: int,
     M_use: int,
 ) -> dict:
-    """Compute PCCA+, PCR-3107, chain-rule, and full-liquid bracket metrics at explicit M_use."""
+    """Compute PCCA+, PCR-3107, raw directed exchange counts, and chain-rule metrics at M_use.
+
+    No i.i.d. confidence brackets are emitted here because single correlated MD trajectories
+    and plug-in residual collision sums lack valid coverage guarantees.
+    """
     groups_loc, meta = spectral_pcca_metabasins(P, pi_act, M_use)
     pcr_strict = eval_pcr3107_on_groups(P, groups_loc, k_mult=20, eps=0.05, eta=0.10)
     pcr_loose = eval_pcr3107_on_groups(P, groups_loc, k_mult=10, eps=0.10, eta=0.20)
+
+    # Exact raw directed group-to-group transition counts (prior to C + C^T symmetrization!)
+    C_act = C_raw[np.ix_(active, active)]
+    directed_G = np.zeros((M_use, M_use), dtype=np.int64)
+    for gi, g in enumerate(groups_loc):
+        for hj, h in enumerate(groups_loc):
+            directed_G[gi, hj] = int(np.sum(C_act[np.ix_(g, h)]))
+    off_diag_mat = directed_G.copy()
+    np.fill_diagonal(off_diag_mat, 0)
+    total_off_diag = int(np.sum(off_diag_mat))
+    min_dir_out = int(np.min(np.sum(off_diag_mat, axis=1)))
+    min_dir_in = int(np.min(np.sum(off_diag_mat, axis=0)))
+    if min_dir_out < 5 or min_dir_in < 5:
+        eq_status = "non_equilibrated_insufficient_exchanges"
+        eq_sufficient = False
+    elif min_dir_out < 20 or min_dir_in < 20:
+        eq_status = "limited_bidirectional_exchanges_not_converged"
+        eq_sufficient = False
+    else:
+        eq_status = "adequately_exchanged_exploratory"
+        eq_sufficient = True
 
     # Exact chain-rule decomposition on active component: S_conf^IS = S_conf^MB + H(IS|MB)
     pG = np.array([np.sum(pi_act[g]) for g in groups_loc], dtype=np.float64)
@@ -87,44 +115,16 @@ def compute_grouping_metrics(
         H_intra_act += float(pG[gi] * (-np.sum(np.where(pg > 0, pg * np.log(pg), 0.0))))
     assert abs(S_IS_act - (S_MB_act + H_intra_act)) < 1e-12
 
-    # Full-liquid (including unassigned tail outside active top-K) conservative residual-mass bracket
-    u_obs = 1.0 - float(np.sum(top_counts[active]) / np.sum(all_counts))
-    pG_full_obs = pG * (1.0 - u_obs)
-    n_eff = max(20, int(d["n_samples"] // max(4, 2 * int(lag_s))))
-    alpha = 0.05
-    C_obs = float(np.sum(pG_full_obs**2))
-    r_pcr = math.sqrt(math.log(4.0 / alpha) / (2.0 * n_eff))
-    C_lo_h = max(1e-12, C_obs - r_pcr)
-    C_hi_h = min(1.0, C_obs + r_pcr)
-    u_hi_h = min(1.0, u_obs + r_pcr)
-    h2_hoeff = [-math.log(min(1.0, C_hi_h + u_hi_h**2)), -math.log(C_lo_h)]
-    k_c = int(round(C_obs * n_eff))
-    k_u = int(round(u_obs * n_eff))
-    c_cp_lo, c_cp_hi = cp_ci(k_c, n_eff, alpha / 2.0)
-    _, u_cp_hi = cp_ci(k_u, n_eff, alpha / 2.0)
-    h2_cp = [-math.log(min(1.0, c_cp_hi + u_cp_hi**2)), -math.log(max(1e-12, c_cp_lo))]
-    M_res_obs = max(1, int(d["K_distinct"] - len(active)))
-    h1_uncond_lo = float(-np.sum(np.where(pG_full_obs > 0, pG_full_obs * np.log(pG_full_obs), 0.0))) + h_atom_f(u_obs)
-    h1_pcr_cond_hi = float(-np.sum(np.where(pG_full_obs > 0, pG_full_obs * np.log(pG_full_obs), 0.0))) + (
-        0.0 if u_obs <= 0 else u_obs * math.log(M_res_obs / u_obs)
-    )
-    tail_cnt = all_counts[d["K_top"] :]
-    unass_idx = [i for i in range(len(top_counts)) if i not in set(active)]
-    unass_cnts = np.concatenate([top_counts[unass_idx], tail_cnt]) if len(unass_idx) or len(tail_cnt) else np.array([])
-    if len(unass_cnts) > 0 and u_obs > 0:
-        q_tilde = unass_cnts / float(np.sum(unass_cnts))
-        c_tilde_obs = max(1.0 / M_res_obs, float(np.sum(q_tilde**2)))
-        _, ht_hi_res = sharp_h1_interval_over_c(c_tilde_obs, c_tilde_obs, M_res_obs)
-        h1_ht_cond_hi = float(-np.sum(np.where(pG_full_obs > 0, pG_full_obs * np.log(pG_full_obs), 0.0))) + u_obs * (
-            math.log(1.0 / u_obs) + ht_hi_res
-        )
-    else:
-        h1_ht_cond_hi = h1_pcr_cond_hi
-
     return {
         "M_used": M_use,
         "group_sizes": [len(g) for g in groups_loc],
         "group_weights_active": [float(x) for x in pG],
+        "directed_group_counts": directed_G.tolist(),
+        "total_off_diag_exchanges": total_off_diag,
+        "min_directed_exit_count": min_dir_out,
+        "min_directed_entry_count": min_dir_in,
+        "equilibrium_status": eq_status,
+        "bidirectional_equilibration_sufficient": eq_sufficient,
         "Q_trace": meta["Q_trace"],
         "kyfan_opt": meta["kyfan_opt"],
         "is_psd": meta["is_psd"],
@@ -142,12 +142,11 @@ def compute_grouping_metrics(
         "H2_MB_active": H2_MB_act,
         "gap_H1_minus_H2_MB_active": S_MB_act - H2_MB_act,
         "gap_pct_of_S_MB_active": (100.0 * (S_MB_act - H2_MB_act) / S_MB_act) if S_MB_act > 0 else 0.0,
-        "n_eff_bracket_demo": n_eff,
-        "H2_hoeffding_bracket_full": h2_hoeff,
-        "H2_cp_bracket_full": h2_cp,
-        "H1_uncond_lo_plugin_full": h1_uncond_lo,
-        "H1_pcr_cond_hi_Mres_obs": h1_pcr_cond_hi,
-        "H1_ht_cond_hi_Mres_obs": h1_ht_cond_hi,
+        "confidence_brackets_note": (
+            "Omitted for single correlated KA2D trajectories: i.i.d. Clopper-Pearson/Hoeffding "
+            "intervals on plug-in sum p_G^2 and HT upper bounds using plug-in c_res and observed "
+            "M_res carry no valid coverage guarantee under temporal correlation or unobserved tail states."
+        ),
     }
 
 
@@ -182,8 +181,8 @@ def analyze_bmlj_file(path: str, M_target: int = 4) -> dict:
                 best_gap_M = mm
 
         M_use = min(M_target, len(active) - 2)
-        m4 = compute_grouping_metrics(P, pi_act, active, d, all_counts, top_counts, int(lag_s), M_use)
-        mb = compute_grouping_metrics(P, pi_act, active, d, all_counts, top_counts, int(lag_s), min(best_gap_M, len(active) - 2))
+        m4 = compute_grouping_metrics(C, P, pi_act, active, all_counts, top_counts, M_use)
+        mb = compute_grouping_metrics(C, P, pi_act, active, all_counts, top_counts, min(best_gap_M, len(active) - 2))
         u_obs = 1.0 - float(np.sum(top_counts[active]) / np.sum(all_counts))
 
         entry = {
