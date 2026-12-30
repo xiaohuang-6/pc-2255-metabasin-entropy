@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.out
+*.err
+*.pdf
+*.tex

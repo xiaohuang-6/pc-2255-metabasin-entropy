@@ -1,0 +1,407 @@
+{
+  "equal_weight_estimators": {
+    "H_true": 2.995732273553991,
+    "M": 20,
+    "estimators": [
+      {
+        "H_true": 2.995732273553991,
+        "N": 30,
+        "chao_shen_bias": 0.046419306014828354,
+        "chao_shen_mean": 3.042151579568819,
+        "miller_madow_bias": -0.11833757227203412,
+        "miller_madow_mean": 2.8773947012819567,
+        "plugin_bias": -0.3645709056053672,
+        "plugin_mean": 2.6311613679486237
+      },
+      {
+        "H_true": 2.995732273553991,
+        "N": 60,
+        "chao_shen_bias": -0.00767621689843212,
+        "chao_shen_mean": 2.9880560566555587,
+        "miller_madow_bias": -0.02266959854542705,
+        "miller_madow_mean": 2.973062675008564,
+        "plugin_bias": -0.17331959854542678,
+        "plugin_mean": 2.822412675008564
+      },
+      {
+        "H_true": 2.995732273553991,
+        "N": 120,
+        "chao_shen_bias": -0.05416683877524031,
+        "chao_shen_mean": 2.9415654347787505,
+        "miller_madow_bias": -0.0033671291360164446,
+        "miller_madow_mean": 2.9923651444179744,
+        "plugin_bias": -0.08234212913601624,
+        "plugin_mean": 2.9133901444179746
+      },
+      {
+        "H_true": 2.995732273553991,
+        "N": 400,
+        "chao_shen_bias": -0.02385495007583449,
+        "chao_shen_mean": 2.9718773234781564,
+        "miller_madow_bias": -0.00010785199043761295,
+        "miller_madow_mean": 2.9956244215635532,
+        "plugin_bias": -0.02385785199043733,
+        "plugin_mean": 2.9718744215635535
+      }
+    ]
+  },
+  "harremoes_topsoe": {
+    "examples": [
+      {
+        "H2_naive_lo": 0.6931471805599453,
+        "HT_sharp_hi": 0.8675632284814614,
+        "HT_sharp_lo": 0.6931471805599453,
+        "M": 3,
+        "c_tilde": 0.5,
+        "ln_M_naive_hi": 1.0986122886681098,
+        "max_cfg": [
+          1,
+          2,
+          0.6666666666666666,
+          0.16666666666666669
+        ],
+        "min_cfg": [
+          1,
+          1,
+          0.5,
+          0.5
+        ],
+        "width_reduction_ratio": 2.32470069663897
+      },
+      {
+        "H2_naive_lo": 0.40546510810816444,
+        "HT_sharp_hi": 0.6291092004295408,
+        "HT_sharp_lo": 0.5157067364635544,
+        "M": 3,
+        "c_tilde": 0.666667,
+        "ln_M_naive_hi": 1.0986122886681098,
+        "max_cfg": [
+          1,
+          2,
+          0.8047378541243649,
+          0.09763107293781753
+        ],
+        "min_cfg": [
+          1,
+          1,
+          0.21132486540518713,
+          0.7886751345948129
+        ],
+        "width_reduction_ratio": 6.112276191528307
+      },
+      {
+        "H2_naive_lo": 0.16251892949777494,
+        "HT_sharp_hi": 0.3335083207993749,
+        "HT_sharp_lo": 0.28282923200147086,
+        "M": 3,
+        "c_tilde": 0.85,
+        "ln_M_naive_hi": 1.0986122886681098,
+        "max_cfg": [
+          1,
+          2,
+          0.9202272287219669,
+          0.03988638563901653
+        ],
+        "min_cfg": [
+          1,
+          1,
+          0.08166998673296222,
+          0.9183300132670378
+        ],
+        "width_reduction_ratio": 18.47099822380881
+      },
+      {
+        "H2_naive_lo": 1.2039728043259361,
+        "HT_sharp_hi": 1.4094905514432918,
+        "HT_sharp_lo": 1.253510916211658,
+        "M": 5,
+        "c_tilde": 0.3,
+        "ln_M_naive_hi": 1.6094379124341003,
+        "max_cfg": [
+          1,
+          4,
+          0.48284271247461896,
+          0.12928932188134526
+        ],
+        "min_cfg": [
+          1,
+          3,
+          0.05635083268962918,
+          0.3145497224367903
+        ],
+        "width_reduction_ratio": 2.599474652611143
+      },
+      {
+        "H2_naive_lo": 0.5108256237659907,
+        "HT_sharp_hi": 0.8692663364342268,
+        "HT_sharp_lo": 0.5895144857350482,
+        "M": 5,
+        "c_tilde": 0.6,
+        "ln_M_naive_hi": 1.6094379124341003,
+        "max_cfg": [
+          1,
+          4,
+          0.7656854249492381,
+          0.05857864376269048
+        ],
+        "min_cfg": [
+          1,
+          1,
+          0.27639320225002106,
+          0.7236067977499789
+        ],
+        "width_reduction_ratio": 3.9270956954256717
+      },
+      {
+        "H2_naive_lo": 0.16251892949777494,
+        "HT_sharp_hi": 0.38541374233702325,
+        "HT_sharp_lo": 0.28282923200147086,
+        "M": 5,
+        "c_tilde": 0.85,
+        "ln_M_naive_hi": 1.6094379124341003,
+        "max_cfg": [
+          1,
+          4,
+          0.9211102550927979,
+          0.019722436226800533
+        ],
+        "min_cfg": [
+          1,
+          1,
+          0.08166998673296222,
+          0.9183300132670378
+        ],
+        "width_reduction_ratio": 14.104653599295599
+      },
+      {
+        "H2_naive_lo": 1.8971199848858813,
+        "HT_sharp_hi": 2.132196334232932,
+        "HT_sharp_lo": 1.9154628721976616,
+        "M": 10,
+        "c_tilde": 0.15,
+        "ln_M_naive_hi": 2.302585092994046,
+        "max_cfg": [
+          1,
+          9,
+          0.31213203435596426,
+          0.07642977396044842
+        ],
+        "min_cfg": [
+          1,
+          6,
+          0.06461106321354766,
+          0.15589815613107538
+        ],
+        "width_reduction_ratio": 1.870800679786958
+      },
+      {
+        "H2_naive_lo": 0.5978370007556204,
+        "HT_sharp_hi": 1.1559897885598578,
+        "HT_sharp_lo": 0.6422786088974523,
+        "M": 10,
+        "c_tilde": 0.55,
+        "ln_M_naive_hi": 2.302585092994046,
+        "max_cfg": [
+          1,
+          9,
+          0.7363961030678927,
+          0.029289321881345254
+        ],
+        "min_cfg": [
+          1,
+          1,
+          0.341886116991581,
+          0.658113883008419
+        ],
+        "width_reduction_ratio": 3.318495216239466
+      },
+      {
+        "H2_naive_lo": 0.16251892949777494,
+        "HT_sharp_hi": 0.44718187079997773,
+        "HT_sharp_lo": 0.28282923200147086,
+        "M": 10,
+        "c_tilde": 0.85,
+        "ln_M_naive_hi": 2.302585092994046,
+        "max_cfg": [
+          1,
+          9,
+          0.9215838362577491,
+          0.008712907082472323
+        ],
+        "min_cfg": [
+          1,
+          1,
+          0.08166998673296222,
+          0.9183300132670378
+        ],
+        "width_reduction_ratio": 13.021185294870442
+      },
+      {
+        "H2_naive_lo": 2.5902671654458267,
+        "HT_sharp_hi": 2.8494965585024077,
+        "HT_sharp_lo": 2.6024338311013895,
+        "M": 20,
+        "c_tilde": 0.075,
+        "ln_M_naive_hi": 2.995732273553991,
+        "max_cfg": [
+          1,
+          19,
+          0.20411035007422437,
+          0.04188892894346188
+        ],
+        "min_cfg": [
+          1,
+          13,
+          0.01384101608358176,
+          0.07585838337818601
+        ],
+        "width_reduction_ratio": 1.6411423624010926
+      },
+      {
+        "H2_naive_lo": 0.6443570163905132,
+        "HT_sharp_hi": 1.4105774295538764,
+        "HT_sharp_lo": 0.667934565357747,
+        "M": 20,
+        "c_tilde": 0.525,
+        "ln_M_naive_hi": 2.995732273553991,
+        "max_cfg": [
+          1,
+          19,
+          0.7217514421272202,
+          0.014644660940672622
+        ],
+        "min_cfg": [
+          1,
+          1,
+          0.3881966011250105,
+          0.6118033988749896
+        ],
+        "width_reduction_ratio": 3.166226150585468
+      },
+      {
+        "H2_naive_lo": 0.16251892949777494,
+        "HT_sharp_hi": 0.5047154824708738,
+        "HT_sharp_lo": 0.28282923200147086,
+        "M": 20,
+        "c_tilde": 0.85,
+        "ln_M_naive_hi": 2.995732273553991,
+        "max_cfg": [
+          1,
+          19,
+          0.9217797887081348,
+          0.004116853225887641
+        ],
+        "min_cfg": [
+          1,
+          1,
+          0.08166998673296222,
+          0.9183300132670378
+        ],
+        "width_reduction_ratio": 12.76876479755965
+      }
+    ],
+    "kkt_f2_unique_root": "-1/(2*lam)",
+    "max_uses_1_small_M_minus_1_large_in_tests": true,
+    "min_uses_1_large_s_minus_1_small_in_tests": true,
+    "random_dirichlet_vectors_tested": 2400,
+    "residual_tightening_demo_u010_M20_cr00025": {
+      "HT_res_H1_lower": 0.3688879454113937,
+      "HT_res_H1_upper": 0.45090998651699277,
+      "M_res": 20,
+      "c_res": 0.0025,
+      "c_tilde": 0.25,
+      "pcr3107_res_H1_lower": 0.23025850929940456,
+      "pcr3107_res_H1_upper": 0.5298317366548037,
+      "u": 0.1,
+      "width_ratio_pcr_over_HT": 3.652350311176898
+    },
+    "slsqp_M10_c025_match_err": 6.661338147750939e-16,
+    "worst_max_slack": 2.1667109238803314e-12,
+    "worst_min_slack": 1.1102230246251565e-16
+  },
+  "impossibility": {
+    "lim_H1_at_u010_cr00025": "oo",
+    "lim_sum_q2_symbolic": "cr",
+    "sum_q_symbolic": "u",
+    "witness_M1e6_H1": "[0.99034870525358780453 +/- 2.26e-21]",
+    "witness_M1e6_c_actual": "[0.0025000025000025000025 +/- 4e-27]"
+  },
+  "pcr3107_rational_repro": {
+    "hi_20_9": "[2.2222222222222222222 +/- 2.23e-20]",
+    "lo_50_23": "[2.1739130434782608696 +/- 3.48e-20]"
+  },
+  "sample_complexity": {
+    "coverage_M20_Npair400": {
+      "clopper_pearson_coverage": 0.959,
+      "clopper_pearson_finite_upper_fraction": 1.0,
+      "clopper_pearson_mean_finite_width": 0.9165296339919665,
+      "hoeffding_coverage": 1.0,
+      "hoeffding_finite_upper_fraction": 0.02,
+      "hoeffding_mean_finite_width": 4.383566907684118,
+      "trials": 1000,
+      "true_C": 0.05,
+      "true_H2": 2.995732273553991
+    },
+    "mc_ustat_checks": {
+      "equal_4": {
+        "C_exact": 0.25,
+        "T3_exact": 0.0625,
+        "T3_minus_C2": 0.0,
+        "mean_mc": 0.25005127118644066,
+        "var_exact": 0.00010593220338983052,
+        "var_mc": 0.00010854265305529673
+      },
+      "unequal_4": {
+        "C_exact": 0.30000000000000004,
+        "T3_exact": 0.10000000000000002,
+        "T3_minus_C2": 0.009999999999999995,
+        "mean_mc": 0.3001389830508474,
+        "var_exact": 0.000774011299435028,
+        "var_mc": 0.0007628476700074505
+      }
+    },
+    "scaling_table": [
+      {
+        "C_true": 0.1353352832366127,
+        "H2_nats": 2.0,
+        "cp_chernoff_N_pair_half_C": 260,
+        "cp_chernoff_N_pair_nonzero": 33,
+        "pair_speedup_factor": 0.46153846153846156,
+        "pcr3107_hoeffding_N_pair": 120,
+        "ustat_single_draws_equal_weight": 24
+      },
+      {
+        "C_true": 0.01831563888873418,
+        "H2_nats": 4.0,
+        "cp_chernoff_N_pair_half_C": 1915,
+        "cp_chernoff_N_pair_nonzero": 240,
+        "pair_speedup_factor": 3.4109660574412533,
+        "pcr3107_hoeffding_N_pair": 6532,
+        "ustat_single_draws_equal_weight": 63
+      },
+      {
+        "C_true": 0.0024787521766663585,
+        "H2_nats": 6.0,
+        "cp_chernoff_N_pair_half_C": 14143,
+        "cp_chernoff_N_pair_nonzero": 1768,
+        "pair_speedup_factor": 25.213745315703882,
+        "pcr3107_hoeffding_N_pair": 356598,
+        "ustat_single_draws_equal_weight": 169
+      },
+      {
+        "C_true": 0.00033546262790251185,
+        "H2_nats": 8.0,
+        "cp_chernoff_N_pair_half_C": 104502,
+        "cp_chernoff_N_pair_nonzero": 13063,
+        "pair_speedup_factor": 186.30827161202657,
+        "pcr3107_hoeffding_N_pair": 19469587,
+        "ustat_single_draws_equal_weight": 458
+      }
+    ],
+    "var_U_equal_weight_symbolic": "2*C*(1 - C)/(N*(N - 1))",
+    "var_U_symbolic": "2*(-C**2 + C)/(N*(N - 1)) + (-C**2 + T3)*(4*N - 8)/(N*(N - 1))"
+  },
+  "status": "PROVED_AND_VERIFIED",
+  "theorem": "T2",
+  "title": "H1 impossibility without M_res, sharp Harremoes-Topsoe (u, C_res, M_res) bounds, Chernoff/U-stat scaling, and bias-corrected equal-weight limit"
+}

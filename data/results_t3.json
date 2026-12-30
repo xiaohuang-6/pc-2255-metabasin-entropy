@@ -1,0 +1,100 @@
+{
+  "gamma_pel": {
+    "discrete_5state_fd_identity_err_upper": "6.431e-80",
+    "eq13_saddle_check": "0",
+    "eq14_branch_audit": {
+      "alpha_gt1_2p5_arg": "[-0.29955264274481 +/- 4.40e-15]",
+      "alpha_gt1_W0_lowE": "[0.73196392360211 +/- 6.13e-16]",
+      "alpha_gt1_W0_residual_upper": "4.918e-80",
+      "alpha_gt1_Wm1_highE": "[2.6771026805857 +/- 4.52e-14]",
+      "alpha_lt1_0p5_arg_positive": "[22.046352761283 +/- 2.04e-13]",
+      "alpha_lt1_W0_unique_real_root": "[1.1361689733209 +/- 1.38e-14]",
+      "alpha_lt1_Wm1_exists_on_reals": false
+    },
+    "gap_gamma_formula": "a0*(u/(u + 1) + log((u + 1)/(m*u + 1))/(m - 1))",
+    "gaussian_limit_check": "sig**2*(bt**2*m**2 - 2*bt**2*m + bt**2)/(2*m - 2)",
+    "gaussian_vs_gamma_curve": [
+      {
+        "T": "2.0",
+        "gamma_a4_gap": "[0.0410676634593 +/- 3.90e-14]",
+        "gamma_a4_s1": "[0.949768072665 +/- 9.23e-14]",
+        "gamma_a4_s2_untrunc": "[0.908700409206 +/- 4.32e-13]",
+        "gauss_gap_untrunc": "0.0625000000000",
+        "gauss_s1": "0.937500000000",
+        "gauss_s2_trunc": "0.875000000000",
+        "gauss_s2_untrunc": "0.875000000000"
+      },
+      {
+        "T": "1.2",
+        "gamma_a4_gap": "[0.0901389455335 +/- 1.64e-14]",
+        "gamma_a4_s1": "[0.877415912635 +/- 6.46e-14]",
+        "gamma_a4_s2_untrunc": "[0.787276967101 +/- 4.52e-13]",
+        "gauss_gap_untrunc": "[0.173611111111 +/- 1.12e-13]",
+        "gauss_s1": "[0.826388888889 +/- 1.12e-13]",
+        "gauss_s2_trunc": "[0.652777777778 +/- 2.23e-13]",
+        "gauss_s2_untrunc": "[0.652777777778 +/- 2.23e-13]"
+      },
+      {
+        "T": "0.9",
+        "gamma_a4_gap": "[0.134350599943 +/- 1.81e-14]",
+        "gamma_a4_s1": "[0.802792818255 +/- 4.17e-13]",
+        "gamma_a4_s2_untrunc": "[0.668442218312 +/- 4.36e-13]",
+        "gauss_gap_untrunc": "[0.308641975309 +/- 3.59e-13]",
+        "gauss_s1": "[0.691358024691 +/- 3.59e-13]",
+        "gauss_s2_trunc": "[0.395061728395 +/- 6.18e-14]",
+        "gauss_s2_untrunc": "[0.382716049383 +/- 2.84e-13]"
+      },
+      {
+        "T": "0.75",
+        "gamma_a4_gap": "[0.169839026397 +/- 1.41e-13]",
+        "gamma_a4_s1": "[0.736639360255 +/- 2.81e-13]",
+        "gamma_a4_s2_untrunc": "[0.566800333858 +/- 1.41e-13]",
+        "gauss_gap_untrunc": "[0.444444444444 +/- 4.45e-13]",
+        "gauss_s1": "[0.555555555556 +/- 4.45e-13]",
+        "gauss_s2_trunc": "[0.222222222222 +/- 2.23e-13]",
+        "gauss_s2_untrunc": "[0.111111111111 +/- 1.12e-13]"
+      },
+      {
+        "T": "0.60",
+        "gamma_a4_gap": "[0.221594489368 +/- 6.38e-14]",
+        "gamma_a4_s1": "[0.630035406778 +/- 4.19e-13]",
+        "gamma_a4_s2_untrunc": "[0.408440917410 +/- 4.83e-13]",
+        "gauss_gap_untrunc": "[0.694444444444 +/- 4.45e-13]",
+        "gauss_s1": "[0.305555555556 +/- 4.45e-13]",
+        "gauss_s2_trunc": "[0.0555555555556 +/- 4.45e-14]",
+        "gauss_s2_untrunc": "[-0.388888888889 +/- 1.12e-13]"
+      },
+      {
+        "T": "0.52",
+        "gamma_a4_gap": "[0.259539713311 +/- 3.22e-13]",
+        "gamma_a4_s1": "[0.543958825769 +/- 2.89e-13]",
+        "gamma_a4_s2_untrunc": "[0.284419112457 +/- 3.90e-13]",
+        "gauss_gap_untrunc": "[0.924556213018 +/- 2.49e-13]",
+        "gauss_s1": "[0.0754437869822 +/- 4.86e-14]",
+        "gauss_s2_trunc": "[0.00295857988166 +/- 3.20e-15]",
+        "gauss_s2_untrunc": "[-0.849112426036 +/- 4.98e-13]"
+      }
+    ],
+    "low_T_gap_saturation_m2": "a0*(1 - log(2))",
+    "s1_gamma_formula": "(a0*u + (u + 1)*(-a0*log(u + 1) + s0))/(u + 1)",
+    "sm_gamma_formula": "(a0*log(m*u + 1) - m*(a0*log(u + 1) - s0) - s0)/(m - 1)",
+    "telescoping_identity_err_upper": "6.706e-79"
+  },
+  "gaussian_pel": {
+    "TKm_over_TK1_untrunc": "sqrt(m)",
+    "condensation_C1_jump": "0",
+    "condensation_bt": "btK / m (T = m * T_K)",
+    "condensation_d2_jump": "m**2*sig**2/(m - 1)",
+    "e_star_exact": "-bt*sig**2 + e0",
+    "free_energy_fd_check": "0",
+    "gap_untrunc_formula": "bt**2*sig**2*(m - 1)/2",
+    "near_TK_s1_leading": "sig**2*(T - TK)/TK**3",
+    "near_TK_sm_leading": "m*sig**2*(T - TK)**2/(2*TK**4*(m - 1))",
+    "s1_formula": "-bt**2*sig**2/2 + s0",
+    "sm_frozen_formula": "m*sig**2*(-bt + sqrt(2)*sqrt(s0)/sig)**2/(2*(m - 1))",
+    "sm_untrunc_formula": "-bt**2*m*sig**2/2 + s0"
+  },
+  "status": "PROVED_AND_VERIFIED",
+  "theorem": "T3",
+  "title": "Exact Renyi-Shannon complexity gap, condensation kink, and Lambert-W audit for Gaussian and Gamma PELs"
+}
